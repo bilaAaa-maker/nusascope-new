@@ -274,11 +274,11 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/lahansumatra-1.png",
+        url: "/images/issues/damkar-1.png",
         caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: antara.news.com)"
       },
       {
-        url: "/images/issues/lahansumatra-2.png",
+        url: "/images/issues/damkar-2.png",
         caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: detik.com)"
       }
     ],
