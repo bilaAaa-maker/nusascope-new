@@ -1,6 +1,6 @@
 import type { Issue } from "./types";
 
-const CURRENT_DATE = "2026-11-21";
+const CURRENT_DATE = "2026-12-02";
 const REAL_NOTE =
   "Konten isu dan berita disusun berdasarkan peristiwa nyata dan data resmi dari lembaga terkait.";
 
@@ -155,6 +155,16 @@ export const ISSUES: Issue[] = [
     lastChecked: CURRENT_DATE,
     status: "aktif",
     verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/kal-1.png",
+        caption: "Demo warga (Sumber: radartasik.id.com)"
+      },
+      {
+        url: "/images/issues/kal-2.png",
+        caption: "Kondisi wilayah yang dijadikan tempat pertambangan (Sumber: res.cenews.com.cn)"
+      }
+    ],
     article: [
       "Di balik aktivitas pertambangan batu bara yang menjadi salah satu bagian dari kegiatan ekonomi Indonesia, ada cerita masyarakat yang tinggal tidak jauh dari kawasan tambang. Cerita itu datang dari Desa Rantau Bakula, sebuah desa di Kabupaten Banjar, Kalimantan Selatan. Selama bertahun-tahun, sebagian warga di sana mengeluhkan perubahan kondisi lingkungan dan kehidupan mereka sejak hadirnya aktivitas pertambangan batu bara milik PT Merge Mining Industry (MMI).",
       "Perusahaan tersebut mulai masuk ke wilayah Rantau Bakula sekitar 2007 menurut laporan WALHI dan Katadata. Perusahaan ini menggunakan metode pertambangan bawah tanah, yaitu mengambil batu bara melalui terowongan di bawah permukaan tanah. Metode tersebut memang berbeda dari tambang terbuka yang menggali permukaan bumi secara langsung. Namun, keberadaan aktivitas tambang yang berdekatan dengan permukiman tetap menimbulkan kekhawatiran bagi warga.",
@@ -250,26 +260,40 @@ export const ISSUES: Issue[] = [
  },
  {
     id: "karhutla-sumsel-2026",
-    headline: "Kebakaran Hutan dan Lahan Sumatra Selatan: Ketika Asap Mengganggu Kehidupan Masyarakat",
+    headline: "Kebakaran Hutan dan Lahan Sumatra Selatan: Api yang Tak Kunjung Padam, Asap yang Mengancam Kehidupan",
     summary:
       "Musim kemarau panjang memicu karhutla di berbagai kabupaten di Sumatra Selatan, mengancam lahan gambut, kesehatan warga, dan perekonomian lokal.",
     category: "bencana",
     provinces: ["Sumatera Selatan"],
-    locationLabel: "Kabupaten OKI, Banyuasin, Musi Banyuasin, Muara Enim, dan Ogan Ilir, Sumatra Selatan",
+    locationLabel: "Desa Sungai Bungin, Kecamatan Pangkalan Lampam, Kabupaten Ogan Komering Ilir (OKI), Sumatera Selatan, Indonesia.",
     coords: [104.75, -3.3],
-    eventDate: "2026-07-01",
+    eventDate: "2026-11-08",
     publishedAt: "2026-11-16",
     lastChecked: CURRENT_DATE,
     status: "aktif",
     verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/lahansumatra-1.png",
+        caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: antara.news.com)"
+      },
+      {
+        url: "/images/issues/lahansumatra-2.png",
+        caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: detik.com)"
+      }
+    ],
     article: [
-      "Kebakaran hutan dan lahan atau sering disebut karhutla merupakan salah satu bencana lingkungan yang berulang di Indonesia. Pada tahun 2026, Sumatra Selatan kembali menghadapi kebakaran yang melanda sejumlah wilayah, terutama Kabupaten Ogan Komering Ilir (OKI), Banyuasin, Musi Banyuasin, Muara Enim, dan Ogan Ilir. Kebakaran mulai muncul sejak Juli 2026 dan semakin meluas ketika musim kemarau berlangsung.",
-      "Sebagian kebakaran terjadi di kawasan lahan gambut. Gambut merupakan lapisan tanah yang terbentuk dari sisa-sisa tumbuhan selama ribuan tahun dan menyimpan banyak karbon. Ketika kondisinya kering, gambut menjadi lebih mudah terbakar. Api bahkan dapat menjalar di bawah permukaan tanah sehingga sulit ditemukan dan dipadamkan. Kondisi musim kemarau yang panjang turut meningkatkan risiko terjadinya kebakaran.",
-      "Dampaknya tidak hanya dirasakan oleh lingkungan, tetapi juga kehidupan masyarakat. Asap kebakaran menyebabkan kualitas udara memburuk dan meningkatkan risiko gangguan pernapasan. Aktivitas pendidikan dan transportasi juga terganggu. Selain itu, masyarakat yang bekerja sebagai petani, pekebun karet, dan nelayan mengalami kesulitan ekonomi akibat menurunnya hasil perkebunan, pertanian, dan perikanan.",
-      "Pemerintah bersama Manggala Agni, BPBD, TNI, Polri, dan masyarakat melakukan berbagai upaya penanganan, seperti pemadaman dari darat, patroli, pemantauan titik panas, serta pembasahan lahan gambut. Pada 15–16 November 2026, Manggala Agni menyatakan kebakaran yang ditangani di Sumatra Selatan telah berhasil dipadamkan setelah hujan turun di sejumlah wilayah. Meskipun demikian, patroli tetap dilakukan untuk mencegah munculnya kembali titik api."
+      "Kebakaran hutan dan lahan kembali melanda Sumatera Selatan pada November 2026. Salah satu wilayah yang mengalami kebakaran cukup luas adalah Desa Sungai Bungin, Kecamatan Pangkalan Lampam, Kabupaten Ogan Komering Ilir (OKI). Sejak 8 November 2026, api dilaporkan membakar kawasan lahan gambut dan terus menjadi perhatian petugas pemadam kebakaran.",
+      "Pada Senin, 9 November 2026, kebakaran di kawasan tersebut diperkirakan telah meluas hingga lebih dari 100 hektare. Kobaran api tidak hanya membakar semak belukar, tetapi juga vegetasi lain di kawasan gambut. Kondisi angin yang cukup kencang turut menyulitkan proses pemadaman karena api dan asap dapat menyebar di area yang luas.",
+      "Peristiwa ini menjadi bagian dari rangkaian karhutla yang terjadi di Sumatera Selatan sepanjang 2026. Hingga 10 September 2026, BPBD Sumatera Selatan mencatat sebanyak 2.676 kejadian karhutla di berbagai wilayah. OKI menjadi daerah dengan jumlah kejadian tertinggi, yakni 459 kejadian.",
+      "Kebakaran di Desa Sungai Bungin bukanlah kebakaran biasa. Kawasan tersebut memiliki lahan gambut yang menyimpan banyak material organik dari sisa-sisa tumbuhan selama ribuan tahun.",
+      "Ketika musim kemarau menyebabkan gambut mengering, material tersebut menjadi lebih mudah terbakar. Api bahkan dapat menjalar di bawah permukaan tanah sehingga sulit diketahui dan dipadamkan sepenuhnya.",
+      "Pada 11 November 2026, Kementerian Kehutanan masih melaporkan proses pemadaman di Sungai Bungin dan Pulau Geronggang, Kabupaten OKI. Total luas lahan terbakar di kedua lokasi diperkirakan mencapai 106 hektare. Dampak karhutla tidak berhenti pada lahan yang terbakar. Asap yang dihasilkan dapat menyebar ke kawasan permukiman dan memperburuk kualitas udara.Kondisi tersebut meningkatkan risiko gangguan pernapasan, terutama bagi anak-anak dan kelompok rentan. Aktivitas masyarakat, pendidikan, serta pekerjaan yang dilakukan di luar ruangan juga dapat terganggu. Bagi masyarakat yang menggantungkan penghasilan dari pertanian dan perkebunan, kebakaran turut membawa ancaman terhadap lahan dan sumber mata pencaharian mereka.",
+      "## Hujan Turun, Pemadaman Berhasil Dilakukan",
+      "Setelah proses pemadaman berlangsung selama beberapa hari, hujan yang turun di sejumlah wilayah Sumatera Selatan membantu mengurangi kebakaran. Pada 12 November 2026, Kementerian Kehutanan masih melaporkan perlunya pemadaman lanjutan di kawasan gambut Sungai Bungin dan Pulau Geronggang. Perkembangan positif kemudian disampaikan pada 16 November 2026. Manggala Agni memastikan kebakaran yang ditangani di wilayah Sumatera Selatan telah berhasil dipadamkan. Meski begitu, petugas tetap melakukan patroli untuk mengantisipasi munculnya kembali titik api, terutama di kawasan gambut.",
     ],
     emas2045:
-      "Isu karhutla berkaitan erat dengan cita-cita Indonesia Emas 2045, terutama dalam mewujudkan masyarakat yang sehat dan lingkungan yang berkelanjutan. Kebakaran hutan dapat mengganggu kesehatan generasi muda, menghambat aktivitas pendidikan, merusak ekosistem, serta menurunkan kesejahteraan masyarakat. Oleh karena itu, menjaga hutan bukan hanya tentang melestarikan alam, tetapi juga melindungi kualitas hidup generasi mendatang.",
+      "Indonesia Emas 2045 bukan hanya tentang kemajuan ekonomi, teknologi, dan pembangunan infrastruktur. Indonesia juga membutuhkan lingkungan yang sehat dan berkelanjutan. Karhutla di Sumatera Selatan menjadi pengingat bahwa kerusakan lingkungan dapat mengancam kesehatan masyarakat, mengganggu pendidikan, serta menurunkan kesejahteraan ekonomi. Jika persoalan ini terus berulang, generasi mendatang berisiko mewarisi lingkungan yang semakin rusak. Karena itu, pencegahan kebakaran hutan perlu menjadi perhatian bersama. Pemerintah harus memperkuat pengawasan dan perlindungan lahan gambut, sementara masyarakat perlu ikut menjaga lingkungan serta menghindari pembukaan lahan dengan cara membakar.",
     sources: [
       { name: "Kementerian Kehutanan – Hotspot Nasional dan Sumsel", url: "https://www.kehutanan.go.id/news/hotspot-nasional-tetap-68-titik-sumsel-kembali-terdeteksi-6-hotspot?utm_source=", kind: "lembaga resmi", note: "Laporan resmi titik panas dan pemantauan karhutla di Sumatra Selatan." }
     ],
@@ -293,12 +317,19 @@ export const ISSUES: Issue[] = [
     lastChecked: CURRENT_DATE,
     status: "aktif",
     verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/dprd-1.png",
+        caption: "(Sumber: dprd.sumbarprov.go.id.com)"
+      },
+    ],
     article: [
-      "Pengelolaan aset daerah merupakan salah satu bagian penting dalam penyelenggaraan pemerintahan. Aset berupa tanah dan bangunan milik pemerintah seharusnya dijaga serta dimanfaatkan secara optimal agar dapat memberikan manfaat bagi masyarakat. Namun, pengelolaan aset Pemerintah Provinsi Sumatera Barat menjadi sorotan setelah DPRD Sumatera Barat menemukan 22 aset daerah yang tidak termanfaatkan secara optimal maupun mengalami berbagai permasalahan. Total nilai aset tersebut mencapai Rp79,02 miliar.",
-      "Temuan tersebut disampaikan oleh Panitia Khusus (Pansus) Pengelolaan Aset DPRD Sumatera Barat dalam Rapat Paripurna pada 6 November 2026. Dari total nilai tersebut, sebesar Rp54,52 miliar merupakan aset yang tidak termanfaatkan atau idle, sedangkan Rp24,50 miliar lainnya termasuk aset bermasalah. Permasalahan yang ditemukan meliputi aset yang dikuasai pihak lain, dokumen kepemilikan yang belum jelas, bangunan rusak berat, hingga pembangunan yang belum diselesaikan.",
-      "Beberapa aset yang menjadi perhatian antara lain tanah bekas Penghubung Wilayah I di Bukittinggi, kolam air tawar di Harau, tanah bekas Pelatihan Kesehatan di Lubuk Alung, serta gedung bangsal penyakit dalam RSUD Prof. Dr. H. Muhammad Yamin. Selain itu, terdapat persoalan pada rumah dinas kehutanan di Bukittinggi dan aset bekas Dinas Pertanian di Jalan Raden Saleh, Padang, yang masih menghadapi kendala administrasi dan penguasaan lahan.",
-      "Permasalahan ini dapat berdampak pada pemanfaatan kekayaan daerah dan hilangnya peluang pemerintah untuk memperoleh Pendapatan Asli Daerah (PAD). Aset yang dibiarkan tidak produktif juga berpotensi kehilangan nilai manfaatnya. Padahal, aset tersebut dapat dimanfaatkan untuk mendukung pelayanan publik, pembangunan fasilitas masyarakat, maupun kegiatan ekonomi daerah apabila dikelola dengan baik.",
-      "Sebagai tindak lanjut, DPRD Sumatera Barat merekomendasikan agar pemerintah provinsi membentuk tim terpadu untuk menyelesaikan persoalan aset tersebut di bawah koordinasi Sekretaris Daerah. Pemerintah juga didorong membentuk unit khusus pengelolaan aset serta menyampaikan laporan perkembangan penyelesaiannya kepada DPRD setiap empat bulan. Rekomendasi tersebut ditetapkan melalui Keputusan DPRD Sumatera Barat Nomor 20/SB/2026."
+      "Pengelolaan aset daerah menjadi salah satu hal penting dalam menjalankan pemerintahan. Tanah, bangunan, dan berbagai fasilitas milik pemerintah seharusnya dijaga serta dimanfaatkan untuk kepentingan masyarakat. Namun, kondisi tersebut menjadi perhatian di Sumatera Barat setelah Panitia Khusus (Pansus) Pengelolaan Aset DPRD Sumatera Barat menemukan 22 aset milik pemerintah provinsi yang belum dimanfaatkan secara optimal maupun mengalami berbagai permasalahan. Nilai keseluruhan aset yang menjadi perhatian tersebut mencapai Rp79,02 miliar.",
+      "Temuan ini disampaikan oleh Ketua Pansus Pengelolaan Aset, Doni Harsiva Yandra, dalam Rapat Paripurna DPRD Sumatera Barat pada Jumat, 6 November 2026. Dari total nilai tersebut, Rp54,52 miliar merupakan aset yang belum dimanfaatkan secara optimal atau disebut idle. Sementara itu, Rp24,50 miliar lainnya merupakan aset yang mengalami berbagai permasalahan. Persoalan yang ditemukan meliputi aset yang dikuasai pihak lain, dokumen kepemilikan yang belum jelas, bangunan dalam kondisi rusak berat, hingga pembangunan yang belum diselesaikan.",
+      "Sejumlah aset yang menjadi perhatian Pansus tersebar di beberapa wilayah Sumatera Barat. Di antaranya tanah bekas Penghubung Wilayah I di Bukittinggi, kolam air tawar di Harau, tanah bekas Pelatihan Kesehatan di Lubuk Alung, serta gedung bangsal penyakit dalam RSUD Prof. Dr. H. Muhammad Yamin, SH. Selain itu, terdapat persoalan pada Rumah Dinas Kehutanan di Bukittinggi. Sebanyak 25 rumah diketahui telah memiliki sertifikat atas nama penghuni sebagai rumah dinas Golongan III. Sementara itu, aset bekas Dinas Pertanian di Jalan Raden Saleh, Padang, masih menghadapi persoalan dokumen kepemilikan dan penguasaan lahan oleh sejumlah pensiunan.",
+      "Permasalahan aset daerah bukan sekadar persoalan bangunan yang tidak digunakan atau tanah yang belum dikelola. Kondisi tersebut juga dapat membuat pemerintah kehilangan kesempatan untuk memperoleh manfaat ekonomi dari kekayaan yang dimiliki. Aset yang dibiarkan terbengkalai berisiko mengalami kerusakan dan tidak memberikan kontribusi bagi masyarakat. Padahal, apabila dikelola dengan baik, aset tersebut dapat dimanfaatkan untuk mendukung pelayanan publik, menyediakan fasilitas masyarakat, maupun membuka peluang peningkatan Pendapatan Asli Daerah (PAD).",
+      "Selain persoalan tanah dan bangunan, Pansus juga menyoroti belum selesainya proses likuidasi dua Badan Usaha Milik Daerah (BUMD), yaitu PT Andalas Tuah Sakato (ATS) dan PT Dinamika Sumbar Jaya (DSJ). Proses likuidasi keduanya telah diputuskan pada 2016, tetapi hingga 2026 belum juga tuntas. Pansus turut mencatat persoalan penyertaan modal daerah pada PT Andalas Rekasindo Pratama (ARP) dan PT Padang Industrial Park (PIP), termasuk status hukum dan pengelolaan tanah seluas 108 hektare yang masih membutuhkan kejelasan.",
+      "Sebagai tindak lanjut, DPRD Sumatera Barat merekomendasikan agar pemerintah provinsi membentuk tim terpadu untuk menyelesaikan persoalan aset bermasalah di bawah koordinasi Sekretaris Daerah. Pemerintah juga didorong membentuk unit khusus pengelolaan aset atau bekerja sama dengan Lembaga Manajemen Aset Negara (LMAN). Selain itu, pemerintah provinsi diminta menyampaikan laporan perkembangan penyelesaian aset kepada DPRD setiap empat bulan. Rekomendasi tersebut disetujui dalam Rapat Paripurna dan ditetapkan melalui Keputusan DPRD Sumatera Barat Nomor 20/SB/2026."
     ],
     emas2045:
       "Permasalahan pengelolaan aset daerah ini berkaitan dengan cita-cita Indonesia Emas 2045, terutama dalam mewujudkan tata kelola pemerintahan yang transparan, akuntabel, dan efektif. Dalam Rencana Pembangunan Jangka Panjang Nasional (RPJPN) 2025–2045, transformasi tata kelola menjadi salah satu misi pembangunan Indonesia. Penguatan kapasitas pemerintah daerah dalam pengelolaan aset juga termasuk arah kebijakan yang tercantum di dalamnya.",
@@ -435,7 +466,7 @@ export const ISSUES: Issue[] = [
   },
  {
   id: "demo-kebebasan-berpendapat-yogyakarta-2026",
-    headline: "Ketika Suara Rakyat Berhadapan dengan Pengamanan: Demonstrasi dan Kebebasan Berpendapat di Yogyakarta",
+    headline: "Demonstrasi Yogyakarta 10 November 2026: Menguji Kebebasan Berpendapat dan Tanggung Jawab Aparat",
     summary:
       "Demonstrasi peringatan Hari Pahlawan pada 10 November 2026 di Yogyakarta berujung kericuhan dan penangkapan ratusan peserta aksi, memicu sorotan terhadap prosedur pengamanan aparat dan perlindungan hak demokrasi.",
     category: "kebijakan",
@@ -478,7 +509,7 @@ export const ISSUES: Issue[] = [
   },
   {
     id: "tragedi-silva-perundungan-malang-2026",
-    headline: "Ketika Lingkungan Remaja Tak Lagi Aman: Tragedi Silva dan Persoalan Perundungan di Indonesia",
+    headline: "Perundungan yang Berujung Tragedi: Kasus Silva dan Tantangan Menciptakan Lingkungan Aman bagi Remaja",
     summary:
       "Meninggalnya siswi SMAN 7 Kota Malang berusia 17 tahun usai diduga mengalami penganiayaan oleh sesama remaja memicu perhatian KPAI dan menyoroti urgensi perlindungan anak serta lingkungan pendidikan yang aman.",
     category: "pendidikan",
@@ -519,7 +550,7 @@ export const ISSUES: Issue[] = [
   },
   {
     id: "pengunduran-diri-wapres-gibran-2026",
-    headline: "Ketika Wakil Presiden Memilih Mundur: Polemik Gibran dan Sejarah Pengunduran Diri dalam Pemerintahan Indonesia",
+    headline: "Isu Mundurnya Wakil Presiden: Polemik Gibran dalam Perspektif Sejarah Politik Indonesia.",
     summary:
       "Pengunduran diri Wakil Presiden Gibran Rakabuming Raka pada 12 November 2026 memicu pembahasan konstitusional mekanisme pengisian kekosongan jabatan Wapres menurut Pasal 8 Ayat (2) UUD 1945.",
     category: "kebijakan",
@@ -608,34 +639,42 @@ export const ISSUES: Issue[] = [
       "Bencana lingkungan yang mengancam permukiman, lahan pertanian, kesehatan masyarakat, serta keberlanjutan ekosistem di wilayah Sumatra.",
     category: "bencana",
     provinces: ["Sumatera Barat"],
-    locationLabel: "Kabupaten Tanah Datar, Sumatra Barat",
+    locationLabel: "Jorong Koto Tinggi, Nagari Pandai Sikek, Kecamatan X Koto, Kabupaten Tanah Datar, Sumatra Barat ",
     coords: [100.58, -0.46],
-    eventDate: "2026-11-16",
+    eventDate: "2026-11-01",
     publishedAt: "2026-12-01",
     lastChecked: CURRENT_DATE,
     status: "aktif",
     verificationNote: REAL_NOTE,
+    images: [
+      { url: "/images/issues/aceh-1.png", source: "bnpb.go.id.com", },
+      { url: "/images/issues/aceh-2.png", source: "oto.okezone.com", }
+    ],
     article: [
-      "Kebakaran hutan dan lahan atau sering disebut karhutla merupakan salah satu bencana lingkungan yang berulang di Indonesia. Pada tahun 2026, Sumatra Selatan kembali menghadapi kebakaran yang melanda sejumlah wilayah, terutama Kabupaten Ogan Komering Ilir (OKI), Banyuasin, Musi Banyuasin, Muara Enim, dan Ogan Ilir. Kebakaran mulai muncul sejak Juli 2026 dan semakin meluas ketika musim kemarau berlangsung.",
-      "Sebagian kebakaran terjadi di kawasan lahan gambut. Gambut merupakan lapisan tanah yang terbentuk dari sisa-sisa tumbuhan selama ribuan tahun dan menyimpan banyak karbon. Ketika kondisinya kering, gambut menjadi lebih mudah terbakar. Api bahkan dapat menjalar di bawah permukaan tanah sehingga sulit ditemukan dan dipadamkan. Kondisi musim kemarau yang panjang turut meningkatkan risiko terjadinya kebakaran.",
-      "Dampak karhutla tidak hanya dirasakan oleh lingkungan, tetapi juga kehidupan masyarakat. Asap kebakaran menyebabkan kualitas udara memburuk dan meningkatkan risiko gangguan pernapasan. Aktivitas pendidikan dan transportasi juga terganggu. Selain itu, masyarakat yang bekerja sebagai petani, pekebun karet, dan nelayan mengalami kesulitan ekonomi akibat menurunnya hasil perkebunan, pertanian, dan perikanan.",
-      "Pemerintah bersama Manggala Agni, BPBD, TNI, Polri, dan masyarakat melakukan berbagai upaya penanganan, seperti pemadaman dari darat, patroli, pemantauan titik panas, serta pembasahan lahan gambut. Pada 15–16 November 2026, Manggala Agni menyatakan kebakaran yang ditangani di Sumatra Selatan telah berhasil dipadamkan setelah hujan turun di sejumlah wilayah. Meskipun demikian, patroli tetap dilakukan untuk mencegah munculnya kembali titik api.",
-      "Pencegahan karhutla perlu dilakukan secara berkelanjutan. Beberapa langkah yang dapat dilakukan adalah menjaga kelembapan lahan gambut, memperkuat pengawasan pembukaan lahan, meningkatkan kesiapsiagaan masyarakat, dan menindaklanjuti aktivitas pembakaran lahan sesuai ketentuan hukum. Pemerintah juga perlu memberikan perlindungan kesehatan dan membantu pemulihan ekonomi masyarakat yang terdampak."
+      "Banjir bandang kembali menerjang wilayah Kabupaten Tanah Datar, Sumatra Barat, pada Minggu, 1 November 2026. Peristiwa tersebut terjadi sekitar pukul 13.30 WIB di Jorong Koto Tinggi, Nagari Pandai Sikek, Kecamatan X Koto. Hujan berintensitas tinggi menyebabkan aliran air dari kawasan hulu Gunung Singgalang meningkat dan meluap ke wilayah permukiman warga. Dalam waktu singkat, air membawa material lumpur dan menggenangi jalan, rumah, serta lahan pertanian masyarakat.",
+      "Bencana ini tidak hanya mengganggu aktivitas warga, tetapi juga menimbulkan kerusakan pada lingkungan tempat mereka tinggal dan bekerja. Berdasarkan informasi yang disampaikan BNPB, sebanyak 15 kepala keluarga harus mengungsi ke Musala Surau Gadang. Banjir tersebut juga berdampak pada 15 unit rumah, sekitar 15 hektare lahan pertanian, dan 20 kolam ikan milik masyarakat. Sementara itu, saat melakukan peninjauan pada 1 November, Gubernur Sumatra Barat menyampaikan hasil pendataan awal yang mencatat lima rumah dan sejumlah lahan pertanian terdampak. Perbedaan angka tersebut menunjukkan bahwa pendataan dampak masih berkembang pada tahap awal penanganan bencana.",
+      "Banjir bandang diduga dipicu oleh hujan dengan intensitas tinggi yang mengguyur kawasan sekitar Gunung Singgalang. Air dari wilayah hulu mengalir menuju daerah yang lebih rendah dengan volume dan arus yang meningkat. Ketika aliran air tidak tertampung oleh jalur sungai, air dapat meluap ke kawasan permukiman dan lahan pertanian. Kondisi wilayah yang berada di sekitar aliran air dan lereng gunung membuat masyarakat perlu lebih waspada, terutama ketika hujan deras berlangsung dalam waktu lama.",
+      "Dampak bencana ini sangat dirasakan oleh masyarakat, khususnya warga yang menggantungkan hidup pada sektor pertanian dan perikanan. Lahan pertanian yang terendam dan tertutup material banjir berisiko mengalami kerusakan sehingga mengganggu kegiatan bercocok tanam. Kolam ikan yang terdampak juga dapat menimbulkan kerugian bagi para pembudidaya. Selain kehilangan tempat tinggal sementara, warga harus membersihkan rumah dan lingkungan dari lumpur serta material yang terbawa arus. Aktivitas sehari-hari pun terganggu karena sebagian warga harus mengungsi dan melakukan pemulihan secara bertahap.",
+      "Pemerintah daerah bersama BPBD dan unsur terkait melakukan penanganan darurat, pendataan kerusakan, serta membantu masyarakat terdampak. Gubernur Sumatra Barat, Mahyeldi Ansharullah, turut meninjau lokasi bencana pada 1 November 2026 dan meminta agar penanganan tidak hanya berfokus pada kondisi darurat, tetapi juga mencakup langkah mitigasi jangka panjang. Pemerintah nagari diminta berkoordinasi dengan pemerintah kabupaten untuk mengurangi risiko kejadian serupa. Masyarakat juga diimbau meningkatkan kewaspadaan, terutama ketika debit air meningkat dan arus sungai terlihat semakin deras.",
+      "Pencegahan banjir bandang perlu dilakukan melalui kerja sama antara pemerintah dan masyarakat. Beberapa langkah yang dapat diperkuat adalah pemantauan kondisi daerah hulu, perbaikan saluran air, pemeliharaan sungai, penguatan sistem peringatan dini, serta penataan kawasan permukiman di wilayah rawan bencana. Edukasi mengenai tindakan yang harus dilakukan saat hujan ekstrem juga penting agar masyarakat dapat mengenali tanda bahaya dan segera menuju tempat yang lebih aman."
     ],
     emas2045:
-      "Isu karhutla berkaitan erat dengan cita-cita Indonesia Emas 2045, terutama dalam mewujudkan masyarakat yang sehat dan lingkungan yang berkelanjutan. Kebakaran hutan dapat mengganggu kesehatan generasi muda, menghambat aktivitas pendidikan, merusak ekosistem, serta menurunkan kesejahteraan masyarakat. Oleh karena itu, menjaga hutan bukan hanya tentang melestarikan alam, tetapi juga melindungi kualitas hidup generasi mendatang.",
+      "Bencana banjir bandang di Tanah Datar berkaitan erat dengan cita-cita Indonesia Emas 2045, terutama dalam mewujudkan masyarakat yang tangguh, sejahtera, dan memiliki lingkungan yang berkelanjutan. Bencana dapat merusak tempat tinggal, mengganggu pendidikan, menghambat kegiatan ekonomi, serta mengancam keberlangsungan sektor pertanian dan perikanan. Oleh karena itu, pembangunan Indonesia tidak cukup hanya berfokus pada kemajuan infrastruktur dan ekonomi, tetapi juga harus memperhatikan keselamatan masyarakat serta kesiapan menghadapi bencana. Dengan pengelolaan lingkungan, pembangunan yang memperhatikan risiko bencana, dan kesiapsiagaan masyarakat, Indonesia dapat membangun masa depan yang lebih aman bagi generasi mendatang.",
     sources: [
-      { name: "InfoPublik – Gubernur Sumbar Tinjau Banjir dan Longsor di Tanah Datar", url: "https://infopublik.id/kategori/bencana/995562/gubernur-sumbar-tinjau-banjir-dan-longsor-di-tanah-datar-minta-penanganan-jangka-panjang?utm_source=", kind: "lembaga resmi", note: "Laporan peninjauan bencana dan permintaan penanganan jangka panjang di Kabupaten Tanah Datar." }
+      { name: "Metro TV News", url: "https://www.metrotvnews.com/read/KXyCmdgY-tanah-datar-diterjang-banjir-bandang-15-kk-mengungsi", },
+      { name: "Info Publik", url: "https://infopublik.id/index.php/kategori/bencana/995562/gubernur-sumbar-tinjau-banjir-dan-longsor-di-tanah-datar-minta-penanganan-jangka-panjang", },
+      { name: "Kabar Minang", url: "https://kabarminang.com/banjir-bandang-landa-tanah-datar-12-rumah-rusak-dan-10-hektare-lahan-pertanian-gagal-panen/", }
+
     ],
     quiz: [
-      { question: "Wilayah kabupaten mana saja yang disebutkan mengalami dampak kebakaran lahan gambut pada tahun 2026?", options: ["Kabupaten OKI, Banyuasin, Musi Banyuasin, Muara Enim, dan Ogan Ilir", "Hanya wilayah perkotaan di pulau Jawa", "Kabupaten Tanah Datar saja", "Seluruh wilayah pesisir utara Kalimantan"], correct: 0, explanation: "Wilayah terdampak meliputi Kabupaten Ogan Komering Ilir (OKI), Banyuasin, Musi Banyuasin, Muara Enim, dan Ogan Ilir." },
-      { question: "Mengapa lahan gambut yang kering sangat berbahaya saat terjadi kebakaran?", options: ["Karena menyimpan banyak karbon dan api dapat menjalar di bawah permukaan tanah sehingga sulit dipadamkan", "Karena gambut mengandung es yang mencair dengan cepat", "Karena api hanya menyala selama lima menit lalu padam sendiri", "Karena lahan gambut tidak memiliki lapisan tanah"], correct: 0, explanation: "Gambut kering menyimpan banyak karbon sehingga mudah terbakar dan apinya dapat menjalar di bawah permukaan tanah." },
-      { question: "Langkah pencegahan berkelanjutan apa yang perlu dilakukan untuk mencegah bencana berulang?", options: ["Menjaga kelembapan lahan gambut, memperkuat pengawasan pembukaan lahan, dan meningkatkan kesiapsiagaan masyarakat", "Membiarkan lahan gambut mengering saat musim kemarau", "Menghentikan patroli setelah hujan turun satu kali", "Mengurangi perlindungan kesehatan bagi warga terdampak"], correct: 0, explanation: "Pencegahan dilakukan dengan menjaga kelembapan gambut, pengawasan pembukaan lahan, kesiapsiagaan masyarakat, dan penegakan hukum." }
+      { question: "Apa faktor utama yang menyebabkan terjadinya banjir bandang di Jorong Koto Tinggi, Nagari Pandai Sikek, Kabupaten Tanah Datar?", options: ["Kerusakan tanggul sungai akibat aktivitas pembangunan", "Hujan berintensitas tinggi yang meningkatkan debit air dari kawasan hulu Gunung Singgalang", "Kabupaten Tanah Datar saja", "Pasang air laut yang menyebabkan aliran sungai meluap", "Penyumbatan sungai akibat limbah rumah tangga"], correct: 0, explanation: "Hujan dengan intensitas tinggi menyebabkan debit air dari kawasan hulu Gunung Singgalang meningkat hingga meluap ke wilayah permukiman warga dengan membawa material lumpur." },
+      { question: "Mengapa banjir bandang tersebut memberikan dampak besar terhadap kondisi ekonomi masyarakat setempat?", options: ["Karena banjir menyebabkan terhentinya seluruh kegiatan perdagangan di Sumatra Barat", "Karena banjir merusak fasilitas industri dan pusat perbelanjaan", "Karena banjir merendam lahan pertanian dan kolam ikan yang menjadi sumber mata pencaharian warga", "Karena banjir menyebabkan seluruh akses transportasi antarkabupaten terputus"], correct: 0, explanation: "Karena banjir merendam sekitar 15 hektare lahan pertanian dan 20 kolam ikan milik masyarakat. Kerusakan tersebut mengganggu kegiatan pertanian dan perikanan yang menjadi sumber mata pencaharian warga." },
+      { question: "Bagaimana upaya mitigasi banjir bandang dapat mendukung terwujudnya Indonesia Emas 2045?", options: ["Dengan mempercepat pembangunan permukiman tanpa mempertimbangkan risiko bencana", "Dengan memusatkan pembangunan hanya pada sektor ekonomi dan infrastruktur", "Dengan memindahkan seluruh masyarakat yang tinggal di wilayah pegunungan", "Dengan meningkatkan kesiapsiagaan masyarakat, melindungi lingkungan, dan mengurangi risiko bencana"], correct: 0, explanation: "Mitigasi melalui pemantauan daerah hulu, perbaikan saluran air, sistem peringatan dini, dan edukasi kebencanaan dapat menciptakan masyarakat yang lebih tangguh, melindungi keberlangsungan ekonomi, serta mewujudkan lingkungan yang berkelanjutan." }
     ]
   },
   {
     id: "tantangan-literasi-tts-2026",
-    headline: "Ketika Guru dan Pengawas Sekolah Tak Mencukupi: Tantangan Literasi Siswa di Timor Tengah Selatan",
+    headline: "Keterbatasan Guru dan Pengawas Sekolah: Tantangan Meningkatkan Literasi Siswa di Timor Tengah Selatan ",
     summary:
       "Capaian literasi dan numerasi yang masih rendah serta keterbatasan tenaga pendidik dan pengawas sekolah di Kabupaten Timor Tengah Selatan, NTT, menyoroti tantangan pemerataan mutu pendidikan dasar.",
     category: "pendidikan",
@@ -750,6 +789,386 @@ export const ISSUES: Issue[] = [
       { question: "Di kawasan mana aktivitas pertambangan PT Priven Lestari di Halmahera Timur memicu sorotan dan penolakan warga?", options: ["Kawasan Pegunungan Wato-Wato", "Kawasan pesisir utara Banda", "Dataran tinggi pulau Flores", "Wilayah perkotaan Ternate"], correct: 0, explanation: "Aktivitas pertambangan PT Priven Lestari disoroti karena berada di kawasan Pegunungan Wato-Wato." },
       { question: "Berdasarkan penelusuran peta WALHI Maluku Utara, berapa luas wilayah konsesi PT Priven Lestari yang bersinggungan dengan kawasan hutan lindung?", options: ["Sekitar 2.672 hektare", "Sekitar 100 hektare", "Seluruh 4.953 hektare", "Tidak ada sama sekali"], correct: 0, explanation: "WALHI Maluku Utara mencatat sekitar 2.672 hektare dari total konsesi bersinggungan dengan kawasan hutan lindung." },
       { question: "Wilayah kecamatan dan permukiman mana yang sumber airnya dikhawatirkan terancam oleh blok pertambangan?", options: ["Kecamatan Maba, Wayafli, Buli Karya, dan Teluk Buli", "Hanya wilayah perkotaan Sofifi", "Kecamatan Jailolo saja", "Pulau Morotai bagian utara"], correct: 0, explanation: "Sumber air tersebut digunakan oleh masyarakat di sekitar Wayafli, Buli Karya, Teluk Buli, dan Kecamatan Maba." }
+    ]
+  },
+  {
+    id: "konflik-pertemanan-kekerasan-remaja-bandung-2026",
+    headline: "Konflik Pertemanan Berujung Kekerasan: Kasus Remaja 17 Tahun di Bandung dan Pentingnya Perlindungan Anak",
+    summary:
+      "Perselisihan terkait uang urunan dalam lingkungan pertemanan di Kecamatan Cicendo, Bandung, berujung pada pengeroyokan yang menewaskan seorang remaja 17 tahun dan memicu sorotan terhadap pencegahan kekerasan remaja.",
+    category: "sosial",
+    provinces: ["Jawa Barat"],
+    locationLabel: "Kecamatan Cicendo, Kota Bandung, Jawa Barat",
+    coords: [107.58, -6.91],
+    eventDate: "2026-11-23",
+    publishedAt: "2026-12-02",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/bandung-1.png",
+        source: "tirto.id",
+        caption: "Ilustrasi penanganan dan penyelidikan kasus kekerasan remaja di Kota Bandung (tirto.id)"
+      }
+    ],
+    article: [
+      "Lingkungan pertemanan seharusnya menjadi tempat bagi remaja untuk merasa aman, diterima, dan saling mendukung. Melalui pertemanan, seseorang dapat belajar menghargai perbedaan, menyelesaikan masalah, dan membangun hubungan yang sehat. Namun, bagaimana jika hubungan yang seharusnya memberikan rasa aman justru berubah menjadi sumber kekerasan?",
+      "Peristiwa yang terjadi di Kecamatan Cicendo, Kota Bandung, menjadi pengingat bahwa konflik dalam lingkungan pergaulan remaja dapat berkembang menjadi persoalan serius apabila tidak diselesaikan dengan baik. Seorang remaja berusia 17 tahun berinisial RDR meninggal dunia setelah diduga menjadi korban pengeroyokan oleh sejumlah orang yang dikenalnya.",
+      "Kasus ini mulai mendapat perhatian publik setelah keluarga korban melaporkan kejadian tersebut kepada kepolisian pada 27 November 2026. Sejak saat itu, polisi melakukan penyelidikan untuk mengetahui rangkaian peristiwa dan pihak-pihak yang diduga terlibat.",
+      "Berdasarkan keterangan kepolisian yang diberitakan ANTARA, peristiwa bermula pada Senin malam, 23 November 2026. Saat itu, korban bersama sejumlah orang yang dikenalnya berkumpul di kawasan Jalan Komud Supadio, Kelurahan Husein Sastranegara, Kecamatan Cicendo, Kota Bandung. Dalam pertemuan tersebut, muncul perselisihan yang berkaitan dengan urusan pembayaran atau uang urunan yang sebelumnya disepakati bersama, lalu berkembang menjadi tindakan kekerasan hingga Selasa dini hari, 24 November 2026.",
+      "Setelah peristiwa tersebut, korban dibawa ke rumah sakit dalam kondisi meninggal dunia dan dimakamkan oleh keluarga di Cilacap, Jawa Tengah. Pada 30 November 2026, polisi menyampaikan terdapat delapan orang yang diduga berkaitan dengan kasus tersebut. Polda Jawa Barat pada 1 Desember 2026 mengonfirmasi bahwa tiga remaja—terdiri atas satu remaja berusia 16 tahun dan dua remaja berusia 17 tahun—telah diamankan, sementara lima orang lainnya masih dalam pencarian.",
+      "Polisi juga merencanakan pemeriksaan forensik melalui ekshumasi guna memastikan penyebab kematian korban dan melengkapi bukti penyelidikan. Mengenai anggapan di media sosial bahwa kasus ini adalah perundungan (bullying), Kapolrestabes Bandung menyatakan bahwa pemicu awal adalah perselisihan pembayaran antar teman dan perundungan bukan kesimpulan penyelidikan sementara, meski tindakan kekerasan yang membahayakan keselamatan tetap harus diproses hukum secara tegas.",
+      "Kasus di Bandung menunjukkan pentingnya komunikasi terbuka di keluarga, peran layanan konseling dan pendidikan karakter di sekolah, serta kemampuan remaja mengelola emosi tanpa kekerasan. Teman sebaya pun berperan besar dengan tidak mendorong tindakan agresif dan berani mencari pertolongan orang dewasa ketika situasi mulai membahayakan."
+    ],
+    emas2045:
+      "Indonesia Emas 2045 bukan hanya tentang kemajuan ekonomi, teknologi, dan pembangunan infrastruktur, tetapi juga membutuhkan sumber daya manusia berkualitas yang memiliki kepedulian sosial dan mampu membangun hubungan yang sehat. Peristiwa di Bandung menjadi pengingat bahwa keluarga, sekolah, pemerintah, dan masyarakat memiliki tanggung jawab bersama menciptakan lingkungan aman agar setiap anak tumbuh dengan empati dan mampu menyelesaikan konflik tanpa kekerasan.",
+    sources: [
+      {
+        name: "CNN Indonesia – Remaja Tewas Dikeroyok Teman di Bandung, 3 Terduga Pelaku Ditangkap",
+        url: "https://www.cnnindonesia.com/nasional/20261201092943-12-1433533/remaja-tewas-dikeroyok-teman-di-bandung-3-terduga-pelaku-ditangkap/amp?utm_source",
+        kind: "media",
+        note: "Kronologi kejadian dan penangkapan tiga terduga pelaku remaja oleh kepolisian."
+      },
+      {
+        name: "Tribrata News Polri – Polisi Tangkap Tiga Remaja Pelaku Pengeroyokan Maut di Bandung",
+        url: "https://tribratanews.polri.go.id/article/polisi-tangkap-tiga-remaja-pelaku-pengeroyokan-maut-di-bandung?utm_source",
+        kind: "lembaga resmi",
+        note: "Keterangan resmi kepolisian terkait proses penyelidikan dan pengejaran pelaku lainnya."
+      },
+      {
+        name: "ANTARA Jabar – Remaja Tewas Dikeroyok di Cicendo Bandung, Pelaku Remaja Diburu",
+        url: "https://jabar.antaranews.com/berita/722339/remaja-tewas-dikeroyok-di-cicendo-bandung-7-pelaku-remaja-diburu?utm_source",
+        kind: "media",
+        note: "Rincian lokasi kejadian di Kecamatan Cicendo dan penelusuran saksi oleh tim gabungan."
+      },
+      {
+        name: "ANTARA Jabar – Fakta Baru Pengeroyokan Remaja di Cicendo Bandung Dipicu Utang",
+        url: "https://jabar.antaranews.com/berita/722419/fakta-baru-pengeroyokan-remaja-di-cicendo-bandung-dipicu-utang?utm_source",
+        kind: "media",
+        note: "Penjelasan Kapolrestabes Bandung bahwa pemicu awal adalah perselisihan uang urunan/utang."
+      }
+    ],
+    quiz: [
+      {
+        question: "Apa pemicu awal perselisihan dalam kasus pengeroyokan remaja di Cicendo, Bandung menurut keterangan sementara kepolisian?",
+        options: [
+          "Perselisihan terkait urusan pembayaran atau uang urunan bersama",
+          "Persaingan lomba olahraga antar sekolah",
+          "Perundungan berulang di dalam kelas",
+          "Perebutan fasilitas umum di lingkungan warga"
+        ],
+        correct: 0,
+        explanation: "Kapolrestabes Bandung menjelaskan bahwa pemicu awal kejadian adalah perselisihan terkait urusan pembayaran atau uang urunan yang disepakati bersama."
+      },
+      {
+        question: "Berapa jumlah remaja yang telah diamankan Polda Jawa Barat hingga 1 Desember 2026 dalam kasus ini?",
+        options: [
+          "Tiga remaja (satu berusia 16 tahun dan dua berusia 17 tahun)",
+          "Delapan remaja sekaligus",
+          "Satu orang dewasa",
+          "Belum ada yang diamankan sama sekali"
+        ],
+        correct: 0,
+        explanation: "Polda Jawa Barat mengonfirmasi telah mengamankan tiga remaja (satu berusia 16 tahun dan dua berusia 17 tahun), sementara lima orang lainnya masih dicari."
+      },
+      {
+        question: "Mengapa tidak semua konflik antar teman dapat langsung dikategorikan sebagai perundungan (bullying)?",
+        options: [
+          "Karena perundungan ditandai perilaku agresif berulang dan ketimpangan kekuatan, sedangkan konflik biasa bisa terjadi karena perselisihan sesaat",
+          "Karena konflik antar teman tidak pernah melanggar aturan hukum",
+          "Karena perundungan hanya terjadi di media sosial",
+          "Karena konflik antar teman selalu berakhir damai tanpa bantuan orang dewasa"
+        ],
+        correct: 0,
+        explanation: "Perundungan memiliki pola perilaku agresif berulang dan ketimpangan kekuatan, berbeda dengan perselisihan sesaat, meskipun kekerasan tetap tidak dapat dibenarkan."
+      }
+    ]
+  },
+
+  {
+    id: "dugaan-penyadapan-ilegal-makar-mantan-kapolri-2026",
+    headline: "Di Balik Kewenangan Kepolisian: Dugaan Penyadapan Ilegal dan Makar yang Menyeret Mantan Kapolri",
+    summary:
+      "Mantan Kapolri Jenderal Listyo Sigit Prabowo dijatuhi sanksi PTDH melalui sidang kode etik dan ditahan dalam penyidikan dugaan penyadapan ilegal serta makar, memicu sorotan atas pengawasan teknologi dan kewenangan penegak hukum.",
+    category: "kebijakan",
+    provinces: ["Jawa Barat", "DKI Jakarta"],
+    locationLabel: "Kelapa Dua, Kota Depok, Jawa Barat dan Jakarta",
+    coords: [106.84, -6.35],
+    eventDate: "2026-11-24",
+    publishedAt: "2026-12-02",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/sadap-1.png",
+        source: "kabar24.bisnis.com",
+        caption: "Perkembangan sidang etik dan proses hukum dugaan penyadapan ilegal (kabar24.bisnis.com)"
+      }
+    ],
+    article: [
+      "Ada satu pertanyaan yang sulit dihindari ketika seorang pejabat tinggi kepolisian justru terseret dalam perkara hukum: jika mereka yang bertugas menjaga hukum diduga melanggarnya, kepada siapa masyarakat harus menaruh kepercayaan? Pertanyaan itu kini mengiringi kasus yang menyeret nama Jenderal Listyo Sigit Prabowo, mantan Kepala Kepolisian Republik Indonesia, setelah ditetapkan sebagai tersangka dalam perkara dugaan penyadapan ilegal dan dugaan makar terhadap Presiden Prabowo Subianto.",
+      "Puncaknya terjadi pada 30 November 2026. Melalui sidang Komisi Kode Etik Profesi (KKEP), Polri menjatuhkan sanksi Pemberhentian Tidak Dengan Hormat (PTDH) terhadap Listyo Sigit. Kasus ini bermula setelah kepolisian mengungkap dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto, di mana Listyo diduga memberikan perintah dan menerima hasil penyadapan, lalu berkembang ke dugaan makar yang menetapkan enam orang sebagai tersangka.",
+      "Setelah sidang KKEP sempat ditunda pada 26 November 2026 karena ketidakhadiran terperiksa, majelis tetap melanjutkan sidang kedua pada 30 November selama sekitar delapan jam dengan memeriksa delapan saksi. Majelis menyatakan adanya pelanggaran penyalahgunaan kewenangan dan penggunaan perangkat teknologi Polri secara tidak prosedural, sehingga menjatuhkan sanksi etika berupa perbuatan tercela dan sanksi administratif berupa PTDH.",
+      "Penting dipahami bahwa keputusan PTDH merupakan putusan dalam ranah etik dan administratif kepolisian, bukan putusan pengadilan pidana. Kedua perkara pidana tersebut tetap diproses melalui peradilan tersendiri. Hingga informasi 1 Desember 2026, masa penahanan Listyo di Rutan Mako Brimob Kelapa Dua, Depok, diperpanjang penyidik Bareskrim hingga 2 Januari 2027 tanpa fasilitas khusus.",
+      "Sementara itu, pada 24 November 2026, Kejaksaan Agung telah menunjuk 32 jaksa peneliti setelah menerima SPDP untuk mengikuti perkembangan penyidikan dan menelaah berkas perkara tahap pertama yang akan diserahkan penyidik Bareskrim. Masyarakat masih perlu mengawal proses penyidikan hingga persidangan di pengadilan untuk membuktikan fakta hukum secara adil.",
+      "Kasus ini juga membuka pembahasan serius mengenai pengawasan penggunaan teknologi kepolisian agar selalu digunakan untuk kepentingan publik sesuai prosedur hukum, bukan di luar kendali. Kepercayaan publik tidak dibangun melalui seragam atau jabatan tinggi, melainkan ketika hukum ditegakkan secara terbuka, adil, dan dapat dipertanggungjawabkan."
+    ],
+    emas2045:
+      "Indonesia Emas 2045 membutuhkan fondasi hukum yang adil dan institusi negara yang dapat dipercaya. Peristiwa ini menjadi pengingat bahwa kemajuan bangsa tidak akan kokoh apabila kekuasaan dan teknologi canggih tidak disertai tanggung jawab serta pengawasan hukum yang berlaku tanpa memandang jabatan seseorang.",
+    sources: [
+      {
+        name: "Detiknews – Pernyataan Lengkap Polri Tetapkan Listyo Sigit dkk Tersangka Penyadapan Prabowo",
+        url: "https://news.detik.com/berita/d-8737091/pernyataan-lengkap-polri-tetapkan-listyo-sigit-dkk-tersangka-penyadapan-prabowo?utm_source",
+        kind: "media",
+        note: "Keterangan penyidik mengenai penetapan tersangka kasus dugaan penyadapan ilegal."
+      },
+      {
+        name: "Tirto.id – Bareskrim Polri Tetapkan Listyo Sigit cs Sebagai Tersangka Makar",
+        url: "https://tirto.id/bareskrim-polri-tetapkan-listyo-sigit-cs-sebagai-tersangka-makar-id7Y?utm_source",
+        kind: "media",
+        note: "Perkembangan penyidikan Bareskrim terkait dugaan tindak pidana makar."
+      },
+      {
+        name: "Detiknews – Kejagung Turunkan 32 Jaksa Teliti Perkara Penyadapan dan Makar Listyo dkk",
+        url: "https://news.detik.com/berita/d-8768081/kejagung-turunkan-32-jaksa-teliti-perkara-penyadapan-dan-makar-listyo-dkk?utm_source",
+        kind: "media",
+        note: "Penunjukan 32 jaksa peneliti oleh Kejaksaan Agung setelah menerima SPDP."
+      },
+      {
+        name: "CNN Indonesia – Jenderal Listyo Sigit Dipecat dari Polri Terkait Kasus Penyadapan",
+        url: "https://www.cnnindonesia.com/nasional/20261130094552-12-1433086/jenderal-listyo-sigit-dipecat-dari-polri-terkait-kasus-penyadapan/amp?utm_source",
+        kind: "media",
+        note: "Hasil sidang Komisi Kode Etik Profesi (KKEP) yang menjatuhkan sanksi PTDH."
+      },
+      {
+        name: "CNN Indonesia – Kasus Makar-Penyadapan, Listyo Sigit Dipecat & Penahanan Diperpanjang",
+        url: "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang/amp?utm_source",
+        kind: "media",
+        note: "Informasi perpanjangan masa penahanan di Rutan Mako Brimob Depok hingga 2 Januari 2027."
+      },
+      {
+        name: "ANTARA News – Pelajaran Kepemimpinan dari Kasus Listyo Sigit",
+        url: "https://www.antaranews.com/berita/5889639/pelajaran-kepemimpinan-dari-kasus-listyo-sigit?utm_source",
+        kind: "media",
+        note: "Refleksi mengenai pengawasan kewenangan, akuntabilitas jabatan, dan kepercayaan publik."
+      }
+    ],
+    quiz: [
+      {
+        question: "Apa perbedaan antara keputusan PTDH dalam sidang KKEP dengan proses peradilan pidana dalam kasus Listyo Sigit?",
+        options: [
+          "PTDH adalah sanksi etik dan administratif internal Polri, sedangkan pembuktian tindak pidana tetap diproses di pengadilan",
+          "PTDH otomatis menggugurkan seluruh proses hukum pidana di pengadilan",
+          "Sidang KKEP merupakan pengadilan tingkat akhir untuk menjatuhkan hukuman penjara",
+          "Keduanya merupakan proses yang sama dan dipimpin oleh jaksa peneliti"
+        ],
+        correct: 0,
+        explanation: "Sidang KKEP hanya memeriksa pelanggaran kode etik profesi dan menjatuhkan sanksi administratif seperti PTDH, sementara perkara pidana tetap harus dibuktikan di pengadilan."
+      },
+      {
+        question: "Berapa jumlah jaksa peneliti yang ditunjuk Kejaksaan Agung untuk mengikuti perkembangan penyidikan kasus ini?",
+        options: [
+          "32 jaksa peneliti",
+          "8 jaksa peneliti",
+          "6 jaksa peneliti",
+          "15 jaksa peneliti"
+        ],
+        correct: 0,
+        explanation: "Pada 24 November 2026, Kejaksaan Agung menunjuk 32 jaksa peneliti setelah menerima SPDP dari penyidik."
+      },
+      {
+        question: "Pelajaran utama apa yang disorot dari kasus ini terkait penggunaan teknologi oleh institusi negara?",
+        options: [
+          "Penggunaan teknologi harus diawasi ketat dan sesuai prosedur hukum tanpa memandang jabatan",
+          "Teknologi kepolisian boleh digunakan bebas tanpa aturan jika untuk pejabat tinggi",
+          "Institusi penegak hukum tidak perlu menggunakan teknologi sama sekali",
+          "Pengawasan teknologi hanya diperlukan untuk masyarakat umum"
+        ],
+        correct: 0,
+        explanation: "Teknologi negara harus digunakan secara profesional, bertanggung jawab, dan berada dalam pengawasan hukum yang jelas."
+      }
+    ]
+  },
+
+  {
+    id: "dugaan-kekerasan-siswa-sd-pemalang-2026",
+    headline: "Dugaan Kekerasan terhadap Siswa SD di Pemalang: Mengapa Sekolah Harus Menjadi Tempat yang Aman?",
+    summary:
+      "Meninggalnya seorang siswa SD di Kabupaten Pemalang setelah sempat mengeluhkan sakit dan bercerita mengalami dugaan kekerasan dari kakak kelas mendorong penyelidikan kepolisian serta pengawasan DPR RI terhadap keamanan lingkungan sekolah.",
+    category: "sosial",
+    provinces: ["Jawa Tengah"],
+    locationLabel: "Kelurahan Kebondalem, Kabupaten Pemalang, Jawa Tengah",
+    coords: [109.38, -6.89],
+    eventDate: "2026-09-16",
+    publishedAt: "2026-12-01",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [],
+    article: [
+      "Sekolah seharusnya menjadi tempat anak-anak belajar, berteman, dan merasa aman. Namun, sebuah peristiwa di Kabupaten Pemalang, Jawa Tengah, membuat masyarakat kembali mempertanyakan keamanan anak di lingkungan sekolah.",
+      "Seorang siswa sekolah dasar berinisial MH, yang dikenal dengan nama Aqib, meninggal dunia pada 30 September 2026 setelah sempat menjalani perawatan di rumah sakit. Keluarganya menyampaikan bahwa sebelum meninggal, Aqib pernah bercerita mengalami dugaan kekerasan dari beberapa kakak kelasnya di sekolah.",
+      "Berdasarkan pemberitaan Pusiknas Bareskrim Polri, Aqib mulai mengeluhkan sakit ketika masih bersekolah pada pertengahan September 2026 dan menjalani perawatan rumah sakit sejak 17 September. Setelah sempat diperbolehkan pulang, kondisinya kembali memburuk hingga akhirnya meninggal dunia pada 30 September 2026.",
+      "Kasus ini ditangani oleh Polres Pemalang dengan memeriksa sejumlah saksi, termasuk keluarga, pihak sekolah, dan anak-anak yang berkaitan dengan kejadian tersebut, serta melakukan autopsi atas persetujuan keluarga untuk mengetahui penyebab kematian korban.",
+      "Penting untuk dipahami bahwa dugaan kekerasan dan penyebab kematian Aqib merupakan dua hal yang harus dibuktikan melalui penyelidikan. Pada 5 Oktober 2026, DPR RI menyampaikan bahwa polisi belum menyimpulkan adanya hubungan antara dugaan kekerasan di sekolah dengan penyebab kematian korban dan belum menetapkan pihak yang bertanggung jawab dalam keterangan tersebut. Masyarakat pun diimbau tidak menyebarkan tuduhan yang belum terbukti maupun identitas anak-anak yang terlibat.",
+      "Peristiwa ini mengingatkan bahwa sekolah harus menciptakan lingkungan yang membuat siswa berani bercerita saat merasa tidak aman. Guru, orang tua, dan pihak sekolah perlu peka terhadap perubahan perilaku siswa serta menanggapi setiap pengaduan secara serius, sementara siswa perlu memahami bahwa bercanda tidak boleh sampai menyakiti orang lain."
+    ],
+    emas2045:
+      "Indonesia Emas 2045 bergantung pada kualitas generasi mudanya. Anak-anak yang tumbuh di lingkungan sekolah yang aman dan bebas dari kekerasan memiliki kesempatan lebih baik untuk belajar, berkembang, dan membangun rasa percaya diri tanpa rasa takut.",
+    sources: [
+      {
+        name: "Tirto.id – Kronologi Siswa SD di Pemalang Tewas Diduga Korban Perundungan",
+        url: "https://tirto.id/kronologi-siswa-sd-di-pemalang-tewas-diduga-korban-perundungan-hDuJ?utm_source",
+        kind: "media",
+        note: "Kronologi keluhan sakit, perawatan medis, hingga meninggalnya siswa SD di Pemalang."
+      },
+      {
+        name: "Detik Jateng – 4 Anak Jadi Saksi Kasus Perundungan Tewaskan Siswa SD di Pemalang",
+        url: "https://www.detik.com/jateng/berita/d-8692918/4-anak-jadi-saksi-kasus-perundungan-tewaskan-siswa-sd-di-pemalang?utm_source",
+        kind: "media",
+        note: "Penanganan penyelidikan oleh Polres Pemalang termasuk pemeriksaan saksi dan autopsi."
+      },
+      {
+        name: "DPR RI – Legislator Desak Polisi Kawal Kasus Dugaan Kekerasan Siswa SD Pemalang Secara Transparan",
+        url: "http://dpr.go.id/kegiatan-dpr/berita/Legislator-Desak-Polisi-Kawal-Kasus-Dugaan-Kekerasan-Siswa-SD-Pemalang-Secara-Transparan-69781?utm_source",
+        kind: "lembaga resmi",
+        note: "Keterangan DPR RI mengenai status penyelidikan dan dorongan transparansi penanganan kasus."
+      }
+    ],
+    quiz: [
+      {
+        question: "Langkah apa yang dilakukan Polres Pemalang untuk menyelidiki kasus meninggalnya siswa SD berinisial MH (Aqib)?",
+        options: [
+          "Memeriksa sejumlah saksi (keluarga, pihak sekolah, dan anak terkait) serta melakukan autopsi atas persetujuan keluarga",
+          "Langsung menutup sekolah secara permanen tanpa pemeriksaan",
+          "Menyebarkan identitas lengkap seluruh siswa ke media sosial",
+          "Menghentikan penyelidikan karena korban sudah dimakamkan"
+        ],
+        correct: 0,
+        explanation: "Polres Pemalang memeriksa saksi-saksi dari unsur keluarga, sekolah, dan anak terkait serta melakukan autopsi dengan persetujuan keluarga."
+      },
+      {
+        question: "Apa yang disampaikan DPR RI pada 5 Oktober 2026 terkait perkembangan kasus ini?",
+        options: [
+          "Polisi belum menyimpulkan hubungan antara dugaan kekerasan di sekolah dengan penyebab kematian korban",
+          "Kasus telah diputus di pengadilan dan seluruh saksi dijatuhi hukuman",
+          "Tidak ada laporan sama sekali yang masuk ke kepolisian",
+          "Penyebab kematian dipastikan murni karena kecelakaan lalu lintas"
+        ],
+        correct: 0,
+        explanation: "DPR RI menyampaikan bahwa hingga keterangan tersebut dirilis, polisi belum menyimpulkan kaitan antara dugaan kekerasan di sekolah dengan penyebab kematian korban."
+      },
+      {
+        question: "Mengapa masyarakat diimbau berhati-hati dalam menyikapi kasus yang melibatkan anak-anak di sekolah?",
+        options: [
+          "Agar tidak menyebarkan tuduhan yang belum terbukti dan melindungi identitas anak-anak yang terlibat",
+          "Agar sekolah tidak perlu melakukan evaluasi keamanan siswa",
+          "Agar orang tua tidak melapor ke pihak berwenang",
+          "Agar siswa takut menceritakan masalahnya kepada guru"
+        ],
+        correct: 0,
+        explanation: "Menunggu hasil penyelidikan resmi mencegah penyebaran tuduhan yang belum terbukti sekaligus melindungi hak dan identitas anak."
+      }
+    ]
+   },
+  {
+    id: "banjir-meluas-empat-kabupaten-aceh-2026",
+    headline: "Banjir Meluas di Aceh: Empat Kabupaten Terdampak, Warga Hadapi Ancaman Cuaca Ekstrem",
+    summary:
+      "Hujan berintensitas tinggi sejak 26 November 2026 memicu luapan sungai dan banjir di Kabupaten Aceh Barat, Nagan Raya, Aceh Barat Daya, dan Aceh Selatan, menyebabkan kerusakan bangunan serta memaksa puluhan warga mengungsi.",
+    category: "bencana",
+    provinces: ["Aceh"],
+    locationLabel: "Kabupaten Aceh Barat, Nagan Raya, Aceh Barat Daya, dan Aceh Selatan, Aceh",
+    coords: [96.13, 4.14],
+    eventDate: "2026-11-26",
+    publishedAt: "2026-12-02",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [
+      {
+        url: "/images/issues/thaitea-1.png",
+        source: "bpba.acehprov.go.id",
+        caption: "Kondisi genangan banjir di kawasan permukiman warga di Aceh (bpba.acehprov.go.id)"
+      },
+      {
+        url: "/images/issues/thaitea-2.png",
+        source: "waspadaaceh.com",
+        caption: "Pemantauan wilayah terdampak banjir dan luapan sungai di Aceh (waspadaaceh.com)"
+      }
+    ],
+    article: [
+      "Hujan yang turun selama berhari-hari dapat mengubah keadaan suatu wilayah dalam waktu singkat. Jalanan yang biasanya ramai bisa tergenang, sungai yang terlihat tenang dapat meluap, dan rumah yang menjadi tempat berlindung masyarakat bisa ikut terdampak. Situasi seperti inilah yang kembali dihadapi sejumlah masyarakat di Provinsi Aceh pada akhir November 2026.",
+      "Dalam beberapa hari, banjir dilaporkan terjadi di sejumlah kabupaten di Aceh akibat hujan berintensitas tinggi yang meningkatkan debit sungai hingga meluap ke kawasan permukiman. Dampaknya tidak hanya berupa genangan, tetapi juga kerusakan bangunan, terganggunya akses transportasi, dan aktivitas masyarakat yang harus dihentikan sementara.",
+      "Berdasarkan laporan Badan Nasional Penanggulangan Bencana (BNPB) pada 30 November 2026, banjir di Nagan Raya, Aceh Barat Daya, dan Aceh Selatan menjadi bagian dari rangkaian bencana hidrometeorologi pada 29–30 November, sementara wilayah Aceh Barat telah mulai tergenang sejak Kamis malam, 26 November 2026. Di Aceh Barat, banjir berdampak pada enam kecamatan—Johan Pahlawan, Pante Ceureumen, Kaway XVI, Meureubo, Bubon, dan Woyla Timur—dengan pemantauan ketat di daerah aliran Krueng Woyla dan Krueng Meureubo.",
+      "Di Kabupaten Nagan Raya, banjir terjadi pada Minggu dini hari, 29 November 2026, sekitar pukul 02.30 WIB setelah Krueng Lamie meluap ke permukiman di Gampong Ujong Lamie, Kecamatan Darul Makmur. Sementara itu, di Kabupaten Aceh Barat Daya, genangan melanda permukiman di empat kecamatan dan sepuluh desa, merusak berat dua unit warung, serta disertai tanah longsor di Desa Kayee Aceh, Kecamatan Lembah Sabil.",
+      "Adapun di Kabupaten Aceh Selatan, luapan Sungai Lae Soraya dan Sungai Trumon Raya pada 29 November sore merendam wilayah Kecamatan Trumon Tengah, Labuhanhaji Barat, dan Trumon Timur. Peristiwa tersebut merusak lima unit rumah dan memaksa lima kepala keluarga atau sebanyak 35 jiwa mengungsi ke Kompi Brimob.",
+      "BNPB mengingatkan masyarakat Aceh untuk meningkatkan kewaspadaan terhadap cuaca ekstrem, banjir, dan tanah longsor menjelang puncak musim hujan pada Desember 2026 hingga Februari 2027. Penanganan bencana tidak cukup hanya dilakukan saat air sudah menggenang, tetapi membutuhkan pengelolaan daerah aliran sungai, pemeliharaan drainase, perlindungan kawasan resapan, serta sistem peringatan dini dan jalur evakuasi yang jelas bagi warga."
+    ],
+    emas2045:
+      "Mewujudkan Indonesia Emas 2045 membutuhkan pembangunan yang memperhatikan ketahanan terhadap bencana di samping kemajuan ekonomi dan infrastruktur. Perlindungan daerah aliran sungai, tata ruang yang aman, sistem peringatan dini, serta literasi kebencanaan bagi generasi muda menjadi kunci agar masyarakat terlindungi dan pembangunan daerah tidak terhambat oleh risiko bencana hidrometeorologi.",
+    sources: [
+      {
+        name: "KBA.ONE – Banjir Rendam Sejumlah Gampong di Aceh Barat, BPBD Pantau 6 Kecamatan",
+        url: "https://www.kba.one/news/banjir-rendam-sejumlah-gampong-di-aceh-barat-bpbd-pantau-6-kecamatan-dan-siagakan-tim-rescue/index.html?utm_source",
+        kind: "media",
+        note: "Laporan dampak banjir di enam kecamatan Aceh Barat dan pemantauan daerah aliran sungai."
+      },
+      {
+        name: "ANTARA News – BNPB: Waspada Cuaca Ekstrem Aceh Meningkat Jelang Puncak Musim Hujan",
+        url: "https://www.antaranews.com/berita/5880535/bnpb-waspada-cuaca-ekstrem-aceh-meningkat-jelang-puncak-musim-hujan?utm_source",
+        kind: "media",
+        note: "Peringatan dini BNPB menghadapi puncak musim hujan Desember 2026 hingga Februari 2027."
+      },
+      {
+        name: "Jawa Pos – Banjir Melanda Tiga Kabupaten di Aceh, Ratusan Warga Terpaksa Mengungsi",
+        url: "https://www.jawapos.com/berita-daerah/2611300494/banjir-melanda-tiga-kabupaten-di-aceh-ratusan-warga-terpaksa-mengungsi?utm_source",
+        kind: "media",
+        note: "Rincian kondisi pengungsian dan dampak wilayah di sejumlah kabupaten di Aceh."
+      },
+      {
+        name: "BNPB – Perkembangan Situasi dan Penanganan Bencana di Tanah Air 30 November 2026",
+        url: "https://bnpb.go.id/index.php/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-30-november-2026?utm_source",
+        kind: "lembaga resmi",
+        note: "Laporan resmi kejadian banjir dan longsor di Nagan Raya, Aceh Barat Daya, dan Aceh Selatan."
+      }
+    ],
+    quiz: [
+      {
+        question: "Empat kabupaten mana saja di Provinsi Aceh yang terdampak banjir dalam rangkaian peristiwa akhir November 2026 ini?",
+        options: [
+          "Aceh Barat, Nagan Raya, Aceh Barat Daya, dan Aceh Selatan",
+          "Aceh Besar, Pidie, Bireuen, dan Aceh Utara",
+          "Aceh Tengah, Bener Meriah, Gayo Lues, dan Aceh Tenggara",
+          "Aceh Timur, Aceh Tamiang, Langsa, dan Lhokseumawe"
+        ],
+        correct: 0,
+        explanation: "Banjir melanda empat kabupaten di pesisir barat-selatan Aceh, yaitu Aceh Barat, Nagan Raya, Aceh Barat Daya, dan Aceh Selatan."
+      },
+      {
+        question: "Selain banjir, bencana lain apa yang dilaporkan terjadi di Desa Kayee Aceh, Kabupaten Aceh Barat Daya?",
+        options: [
+          "Tanah longsor",
+          "Kebakaran hutan dan lahan",
+          "Gempa bumi tektonik",
+          "Gelombang pasang tsunami"
+        ],
+        correct: 0,
+        explanation: "Selain banjir yang merusak berat dua warung, tanah longsor juga terjadi di Desa Kayee Aceh, Kecamatan Lembah Sabil, Aceh Barat Daya."
+      },
+      {
+        question: "Kapan periode puncak musim hujan yang diwaspadai BNPB di wilayah Aceh menurut laporan tersebut?",
+        options: [
+          "Desember 2026 hingga Februari 2027",
+          "Juni hingga Agustus 2026",
+          "Maret hingga Mei 2027",
+          "September hingga November 2026"
+        ],
+        correct: 0,
+        explanation: "BNPB mengingatkan masyarakat Aceh untuk mewaspadai cuaca ekstrem, banjir, dan tanah longsor menjelang puncak musim hujan Desember 2026 hingga Februari 2027."
+      }
     ]
   },
 ];
