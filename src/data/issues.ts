@@ -807,7 +807,7 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/bandung-1.png",
+        url: "/images/issues/bandung.png",
         source: "tirto.id",
         caption: "Ilustrasi penanganan dan penyelidikan kasus kekerasan remaja di Kota Bandung (tirto.id)"
       }
@@ -902,7 +902,7 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/sadap-1.png",
+        url: "/images/issues/sadap.png",
         source: "kabar24.bisnis.com",
         caption: "Perkembangan sidang etik dan proses hukum dugaan penyadapan ilegal (kabar24.bisnis.com)"
       }
