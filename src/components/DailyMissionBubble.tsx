@@ -18,7 +18,7 @@ export function DailyMissionsBubble() {
   return (
     <>
       
-      <div className="fixed bottom-5 left-5 z-40">
+      <div className="fixed bottom-5 left-5 z-40" data-tutorial="missions">
         <button
           type="button"
           onClick={() => {

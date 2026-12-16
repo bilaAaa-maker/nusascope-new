@@ -102,8 +102,47 @@
     radial-gradient(80% 70% at 100% 10%, color-mix(in oklab, var(--sunny) 50%, transparent), transparent 60%);
 }
 
+.dark {
+  --navy: oklch(0.92 0.02 245);
+  --brand-red: oklch(0.64 0.22 25);
+  --ivory: oklch(0.16 0.035 250);
+  --sky: oklch(0.34 0.09 235);
+  --sunny: oklch(0.32 0.08 85);
+  --leaf: oklch(0.55 0.1 150);
+  --mist: oklch(0.22 0.035 250);
+  --land: oklch(0.27 0.045 245);
+  --land-hover: oklch(0.36 0.08 238);
+  --sea: oklch(0.14 0.03 245);
+  --success: oklch(0.65 0.13 150);
+
+  --background: oklch(0.145 0.032 250);
+  --foreground: oklch(0.95 0.01 245);
+  --card: oklch(0.195 0.038 250);
+  --card-foreground: oklch(0.95 0.01 245);
+  --popover: oklch(0.195 0.038 250);
+  --popover-foreground: oklch(0.95 0.01 245);
+  --primary: oklch(0.95 0.01 245);
+  --primary-foreground: oklch(0.15 0.035 250);
+  --secondary: oklch(0.24 0.04 250);
+  --secondary-foreground: oklch(0.95 0.01 245);
+  --muted: oklch(0.23 0.035 250);
+  --muted-foreground: oklch(0.68 0.025 245);
+  --accent: var(--brand-red);
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: var(--brand-red);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.29 0.04 250);
+  --input: oklch(0.29 0.04 250);
+  --ring: var(--brand-red);
+
+  --shadow-soft: 0 12px 32px -14px oklch(0.05 0.02 250 / 0.75);
+  --shadow-lift: 0 24px 44px -18px oklch(0.04 0.02 250 / 0.85);
+  --gradient-hero: radial-gradient(120% 90% at 10% 0%, color-mix(in oklab, var(--sky) 42%, transparent), transparent 62%),
+    radial-gradient(80% 70% at 100% 10%, color-mix(in oklab, var(--sunny) 28%, transparent), transparent 62%);
+}
+
 @layer base {
-  * {
+  *, *::before, *::after {
     border-color: var(--color-border);
   }
   body {

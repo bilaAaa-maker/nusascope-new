@@ -3,7 +3,7 @@ import { Maximize2, Minimize2, Sparkles, X, Send } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import { useMascot, mascotDisplayName } from "@/lib/mascot";
 import { playSound } from "@/lib/sound";
-import { getUserProfile, COSTUMES, type UserProfile } from "@/lib/gamification";
+import { getUserProfile, recordMascotChatted, type UserProfile } from "@/lib/gamification";
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -107,6 +107,7 @@ export function MascotChat() {
     setInput("");
     setIsLoading(true);
     setMascotMood("think");
+    recordMascotChatted();
 
     try {
       const res = await fetch("/api/chat", {
@@ -282,7 +283,7 @@ export function MascotChat() {
 
       {/* MODE FLOATING MINI WIDGET */}
       {!isFullscreen && (
-        <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end" data-tutorial="chat">
           {isOpen && (
             <div className="animate-bubble-pop mb-3 flex w-80 sm:w-96 flex-col overflow-hidden rounded-3xl border-2 border-brand-red/25 bg-ivory shadow-lift">
               <div className="flex items-center justify-between border-b border-border bg-card px-4 py-3">

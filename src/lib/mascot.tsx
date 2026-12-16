@@ -117,6 +117,7 @@ export const MASCOTS: Mascot[] = [
 ];
 
 const KEY = "nusascope-mascot-v1";
+const TUTORIAL_KEY = "nusascope-tutorial-v1";
 
 interface Ctx {
   ready: boolean;
@@ -126,6 +127,11 @@ interface Ctx {
   pickerOpen: boolean;
   setPickerOpen: (v: boolean) => void;
   getMascotPoseImage: (poseName: string) => string;
+  tutorialOpen: boolean;
+  setTutorialOpen: (v: boolean) => void;
+  tutorialStep: number;
+  setTutorialStep: (v: number) => void;
+  startTutorial: () => void;
 }
 
 const MascotContext = createContext<Ctx | null>(null);
@@ -136,6 +142,8 @@ export function MascotProvider({ children }: { children: ReactNode }) {
   const [nickname, setNickname] = useState("");
   const [pickerOpen, setPickerOpen] = useState(false);
   const [profileVersion, setProfileVersion] = useState(0);
+  const [tutorialOpen, setTutorialOpen] = useState(false);
+  const [tutorialStep, setTutorialStep] = useState(0);
 
   useEffect(() => {
     try {
@@ -159,15 +167,30 @@ export function MascotProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("profile-updated", handleProfileUpdate);
   }, []);
 
+  const startTutorial = useCallback(() => {
+    setTutorialStep(0);
+    setTutorialOpen(true);
+  }, []);
+
   const choose = useCallback((mid: MascotId, nick: string) => {
     setId(mid);
     setNickname(nick);
     try {
       localStorage.setItem(KEY, JSON.stringify({ id: mid, nickname: nick }));
     } catch {
-     
+      // Abaikan jika storage tidak tersedia
     }
     setPickerOpen(false);
+    try {
+      const done = localStorage.getItem(TUTORIAL_KEY);
+      if (done !== "done") {
+        setTutorialStep(0);
+        setTutorialOpen(true);
+      }
+    } catch {
+      setTutorialStep(0);
+      setTutorialOpen(true);
+    }
   }, []);
 
   const mascot = MASCOTS.find((m) => m.id === id) ?? null;
@@ -176,7 +199,7 @@ export function MascotProvider({ children }: { children: ReactNode }) {
     if (!mascot) return "";
     try {
       const profile = getUserProfile();
-      
+
       const isAdatEquipped = profile.equippedCostumes?.some((costumeId) => {
         if (mascot.id === "opi" && (costumeId === "c1" || costumeId.includes("opi"))) return true;
         if (mascot.id === "jalu" && (costumeId === "c2" || costumeId.includes("jalu"))) return true;
@@ -186,17 +209,31 @@ export function MascotProvider({ children }: { children: ReactNode }) {
       });
 
       if (isAdatEquipped) {
-      
         return `/mascots/${mascot.id}-${poseName}-adat.png`;
       }
     } catch {
-     
+      // Abaikan jika profil belum siap
     }
     return mascot.img;
   }, [mascot, profileVersion]);
 
   return (
-    <MascotContext.Provider value={{ ready, mascot, nickname, choose, pickerOpen, setPickerOpen, getMascotPoseImage }}>
+    <MascotContext.Provider
+      value={{
+        ready,
+        mascot,
+        nickname,
+        choose,
+        pickerOpen,
+        setPickerOpen,
+        getMascotPoseImage,
+        tutorialOpen,
+        setTutorialOpen,
+        tutorialStep,
+        setTutorialStep,
+        startTutorial,
+      }}
+    >
       {children}
     </MascotContext.Provider>
   );

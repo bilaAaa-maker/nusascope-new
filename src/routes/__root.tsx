@@ -14,10 +14,16 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { MascotProvider } from "@/lib/mascot";
 import { MascotPicker } from "@/components/MascotPicker";
+import { MascotTutorial } from "@/components/MascotTutorial";
 import { MascotChat } from "@/components/MascotChat";
-import { getUserProfile, getCurrentLevel, type UserProfile } from "@/lib/gamification";
+import {
+  getUserProfile,
+  getCurrentLevel,
+  claimDailyMission,
+  type UserProfile,
+} from "@/lib/gamification";
 import { playSound } from "@/lib/sound";
-import { Coins, CheckCircle2, Sparkles, X, Trophy } from "lucide-react";
+import { Coins, CheckCircle2, Sparkles, X, Trophy, Sun, Moon } from "lucide-react";
 
 function NotFoundComponent() {
   return (
@@ -62,7 +68,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "NUSASCOPE: Platform Pemetaan Isu untuk Pelajar" },
-      { name: "description", content: "Platform literasi berita interaktif untuk pelajar SMA." },
+      { name: "description", content: "Platform literasi berita interaktif dan edukasi untuk pelajar SMA." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -79,7 +85,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
-  // Global Click Sound Effect Listener (Kecuali Kuis, Chatbot, dll.)
   useEffect(() => {
     const handleGlobalClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement;
@@ -96,9 +101,20 @@ function RootShell({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <html lang="id">
+    <html lang="id" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              try {
+                if (localStorage.getItem("nusascope_dark") === "true") {
+                  document.documentElement.classList.add("dark");
+                }
+              } catch (e) {}
+            `,
+          }}
+        />
       </head>
       <body>
         {children}
@@ -108,22 +124,68 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function DarkModeToggle() {
+  const [isDark, setIsDark] = useState(false);
+
+  useEffect(() => {
+    const saved = localStorage.getItem("nusascope_dark") === "true";
+    setIsDark(saved);
+    document.documentElement.classList.toggle("dark", saved);
+  }, []);
+
+  const handleToggle = () => {
+    setIsDark((prev) => {
+      const next = !prev;
+      document.documentElement.classList.toggle("dark", next);
+      try {
+        localStorage.setItem("nusascope_dark", String(next));
+      } catch (e) {}
+      return next;
+    });
+  };
+
+  return (
+    <button
+      type="button"
+      onClick={handleToggle}
+      aria-label={isDark ? "Aktifkan Mode Terang" : "Aktifkan Mode Gelap"}
+      title={isDark ? "Mode Terang" : "Mode Gelap"}
+      className="card-lift inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-bold text-foreground shadow-sm transition hover:bg-muted cursor-pointer"
+    >
+      {isDark ? (
+        <>
+          <Sun className="h-3.5 w-3.5 text-amber-400" />
+          <span className="hidden sm:inline">Light</span>
+        </>
+      ) : (
+        <>
+          <Moon className="h-3.5 w-3.5 text-foreground" />
+          <span className="hidden sm:inline">Dark</span>
+        </>
+      )}
+    </button>
+  );
+}
+
 function DailyMissionsBubble() {
   const [isOpen, setIsOpen] = useState(false);
   const [profile, setProfile] = useState<UserProfile>(getUserProfile());
 
   useEffect(() => {
     const handleUpdate = () => setProfile(getUserProfile());
+    handleUpdate();
     window.addEventListener("profile-updated", handleUpdate);
     return () => window.removeEventListener("profile-updated", handleUpdate);
   }, []);
 
   const missions = profile.dailyMissions || [];
-  const incompleteCount = missions.filter((m) => !m.completed).length;
+  const unclaimedCount = missions.filter(
+    (m) => !m.claimed
+  ).length;
 
   return (
     <>
-      <div className="fixed bottom-5 left-5 z-40">
+      <div className="fixed bottom-5 left-5 z-40" data-tutorial="missions">
         <button
           type="button"
           onClick={() => { playSound("open"); setIsOpen((prev) => !prev); }}
@@ -135,12 +197,12 @@ function DailyMissionsBubble() {
           <div className="text-left">
             <span className="block text-xs font-bold text-brand-red">Misi Harian</span>
             <span className="block text-[11px] text-muted-foreground">
-              {incompleteCount > 0 ? `${incompleteCount} belum selesai` : "Semua selesai!"}
+              {unclaimedCount > 0 ? `${unclaimedCount} belum selesai` : "Semua selesai!"}
             </span>
           </div>
-          {incompleteCount > 0 && (
+          {unclaimedCount > 0 && (
             <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-brand-red text-[10px] font-bold text-white animate-pulse">
-              {incompleteCount}
+              {unclaimedCount}
             </span>
           )}
         </button>
@@ -152,7 +214,7 @@ function DailyMissionsBubble() {
             <div className="flex items-center justify-between border-b border-border pb-3">
               <div className="flex items-center gap-2">
                 <Sparkles className="h-5 w-5 text-brand-red" />
-                <h3 className="font-display text-xl font-bold text-navy">Misi Harian Pelajar</h3>
+                <h3 className="font-display text-xl font-bold text-foreground">Misi Harian Pelajar</h3>
               </div>
               <button
                 type="button"
@@ -169,32 +231,56 @@ function DailyMissionsBubble() {
 
             <div className="space-y-3 max-h-[60vh] overflow-y-auto pr-1">
               {missions.length > 0 ? (
-                missions.map((m) => (
-                  <div
-                    key={m.id}
-                    className={`flex items-center justify-between rounded-2xl border p-4 ${
-                      m.completed ? "border-success/40 bg-success/10" : "border-border bg-card shadow-soft"
-                    }`}
-                  >
-                    <div className="space-y-1 pr-2">
-                      <p className="font-bold text-sm text-foreground">{m.title}</p>
-                      <p className="text-xs text-muted-foreground">
-                        Progres: {m.progress} / {m.target}
-                      </p>
+                missions.map((m) => {
+                  const isDone = Boolean(m.completed) || (m.progress ?? 0) >= m.target;
+                  const canClaim = isDone && !m.claimed;
+                  const coinVal = m.rewardCoin ?? m.rewardCoins ?? 0;
+
+                  return (
+                    <div
+                      key={m.id}
+                      className={`flex items-center justify-between gap-2 rounded-2xl border p-4 ${
+                        m.claimed
+                          ? "border-success/40 bg-success/10"
+                          : canClaim
+                          ? "border-brand-red/50 bg-card shadow-soft"
+                          : "border-border bg-card shadow-soft"
+                      }`}
+                    >
+                      <div className="space-y-1 pr-2">
+                        <p className="font-bold text-sm text-foreground">{m.title}</p>
+                        <p className="text-xs text-muted-foreground">
+                          Progres: {Math.min(m.progress ?? 0, m.target)} / {m.target}
+                        </p>
+                      </div>
+                      <div className="shrink-0 text-right">
+                        {m.claimed ? (
+                          <span className="inline-flex items-center gap-1 text-xs font-bold text-success">
+                            <CheckCircle2 className="h-4 w-4" /> Diklaim
+                          </span>
+                        ) : canClaim ? (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const updated = claimDailyMission(m.id);
+                              if (updated) {
+                                setProfile(updated);
+                                playSound("open");
+                              }
+                            }}
+                            className="no-global-sound rounded-xl bg-brand-red px-3 py-1.5 text-xs font-bold text-white shadow-sm hover:opacity-95 cursor-pointer"
+                          >
+                            Klaim ⚡{m.rewardExp} | 🪙{coinVal}
+                          </button>
+                        ) : (
+                          <span className="inline-flex items-center gap-1 rounded-xl bg-sunny/60 px-3 py-1 text-xs font-bold text-amber-900 dark:text-amber-200">
+                            ⚡ {m.rewardExp} | 🪙 {coinVal}
+                          </span>
+                        )}
+                      </div>
                     </div>
-                    <div className="shrink-0 text-right">
-                      {m.completed ? (
-                        <span className="inline-flex items-center gap-1 text-xs font-bold text-success">
-                          <CheckCircle2 className="h-4 w-4" /> Selesai
-                        </span>
-                      ) : (
-                        <span className="inline-flex items-center gap-1 rounded-xl bg-sunny/60 px-3 py-1 text-xs font-bold text-amber-900">
-                          ⚡ {m.rewardExp} | 🪙 {m.rewardCoin}
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                ))
+                  );
+                })
               ) : (
                 <p className="text-center text-xs text-muted-foreground py-6">Tidak ada misi harian yang tersedia saat ini.</p>
               )}
@@ -223,12 +309,11 @@ function CustomSiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border bg-ivory/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5">
         <Link to="/" className="card-lift flex items-center gap-2">
-          <span className="font-display text-2xl font-black tracking-tight text-navy">
+          <span className="font-display text-2xl font-black tracking-tight text-foreground">
             NUSAS<span className="text-brand-red">CO</span>PE
           </span>
         </Link>
 
-        {/* Header Nav dengan Efek Garis Bawah (Underline Hover) */}
         <nav className="hidden md:flex items-center gap-6 font-semibold text-sm">
           <Link to="/" className="relative py-1 hover:text-brand-red transition after:absolute after:bottom-0 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand-red after:transition-all hover:after:w-full">Peta</Link>
           <Link to="/jelajah" className="relative py-1 hover:text-brand-red transition after:absolute after:bottom-0 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand-red after:transition-all hover:after:w-full">Jelajah Isu</Link>
@@ -238,9 +323,9 @@ function CustomSiteHeader() {
           <Link to="/tentang" className="relative py-1 hover:text-brand-red transition after:absolute after:bottom-0 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-brand-red after:transition-all hover:after:w-full">Tentang</Link>
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="hidden lg:flex items-center gap-3 rounded-full bg-card border border-border px-3.5 py-1.5 text-xs font-bold shadow-sm">
-            <span className="flex items-center gap-1 text-amber-600">🪙 {profile.coins}</span>
+            <span className="flex items-center gap-1 text-amber-600 dark:text-amber-400">🪙 {profile.coins}</span>
             <span className="text-muted-foreground">|</span>
             <div className="flex items-center gap-2">
               <span className="flex items-center gap-1 text-brand-red font-black">
@@ -253,6 +338,8 @@ function CustomSiteHeader() {
             </div>
           </div>
 
+          <DarkModeToggle />
+
           <Link
             to="/profile"
             className="card-lift flex items-center gap-2 rounded-full border-2 border-brand-red/30 bg-card p-1.5 pr-3 shadow-sm hover:border-brand-red transition"
@@ -264,7 +351,7 @@ function CustomSiteHeader() {
                 <span className="text-[10px] font-bold">👤</span>
               )}
             </div>
-            <span className="hidden sm:inline text-xs font-bold text-navy">{profile.name}</span>
+            <span className="hidden sm:inline text-xs font-bold text-foreground">{profile.name}</span>
           </Link>
         </div>
       </div>
@@ -295,6 +382,7 @@ function RootComponent() {
         </main>
         <CustomSiteFooter />
         <MascotPicker />
+        <MascotTutorial/>
         <MascotChat />
         <DailyMissionsBubble />
       </MascotProvider>

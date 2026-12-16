@@ -1,8 +1,10 @@
+import { useEffect } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink, ShieldCheck } from "lucide-react";
 import { getIssue } from "@/data/issues";
-import { STATUS_HELP } from "@/data/types";
+import { CATEGORY_LABEL, STATUS_HELP } from "@/data/types";
 import { formatDate } from "@/lib/filters";
+import { recordArticleRead } from "@/lib/gamification";
 import { CategoryBadge, StatusBadge } from "@/components/Badges";
 import { MascotBubble } from "@/components/MascotBubble";
 import { useMascot } from "@/lib/mascot";
@@ -30,6 +32,18 @@ export const Route = createFileRoute("/isu/$id")({
 function IssuePage() {
   const { issue } = Route.useLoaderData();
   const { mascot } = useMascot();
+
+  useEffect(() => {
+    const wordCount = issue.article.join(" ").split(/\s+/).filter(Boolean).length;
+    const estMinutes = Math.max(1, Math.ceil(wordCount / 180));
+    recordArticleRead({
+      id: issue.id,
+      title: issue.headline,
+      category: CATEGORY_LABEL[issue.category] || issue.category,
+      minutes: estMinutes,
+    });
+  }, [issue.id, issue.headline, issue.category, issue.article]);
+
   return (
     <article className="mx-auto max-w-3xl px-4 py-10">
       <Link to="/" className="inline-flex items-center gap-1 text-sm font-semibold text-muted-foreground hover:text-brand-red">
@@ -50,7 +64,6 @@ function IssuePage() {
         <p className="font-semibold">Status: {STATUS_HELP[issue.status]}</p>
       </div>
 
-      {/* Bagian Render Dokumentasi Foto (Dua Sebelahan & Lebih Kecil) */}
       {issue.images && issue.images.length > 0 && (
         <div className={`mt-6 grid gap-4 ${issue.images.length > 1 ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1"}`}>
           {issue.images.map((img, idx) => (

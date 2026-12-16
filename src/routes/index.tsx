@@ -66,15 +66,19 @@ function Home() {
       </section>
 
       <section className="mx-auto max-w-7xl space-y-4 px-4">
-        <FilterBar value={filters} onChange={(f) => { playSound("pop"); setFilters(f); }} />
-        <IndonesiaMap
-          issues={results}
-          selectedProvince={filters.province}
-          onSelectProvince={(p) => {
-            playSound("pop");
-            setFilters((f) => ({ ...f, province: p }));
-          }}
-        />
+        <div data-tutorial="filters">
+          <FilterBar value={filters} onChange={(f) => { playSound("pop"); setFilters(f); }} />
+        </div>
+        <div data-tutorial="map">
+          <IndonesiaMap
+            issues={results}
+            selectedProvince={filters.province}
+            onSelectProvince={(p) => {
+              playSound("pop");
+              setFilters((f) => ({ ...f, province: p }));
+            }}
+          />
+        </div>
         <p className="text-xs text-muted-foreground">
           Batas wilayah: 38 provinsi Indonesia sesuai pemekaran wilayah terbaru. Warna provinsi menunjukkan wilayah yang terdampak isu yang sedang tampil.
         </p>
@@ -93,7 +97,7 @@ function Home() {
             <p className="mt-1 text-sm text-muted-foreground">Coba ganti provinsi atau kata kunci, atau tekan tombol Reset.</p>
           </div>
         ) : (
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div data-tutorial="explore" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {results.map((i) => <IssueCard key={i.id} issue={i} />)}
           </div>
         )}

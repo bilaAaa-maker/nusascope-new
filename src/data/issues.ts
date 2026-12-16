@@ -157,11 +157,11 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/kal-1.png",
+        url: "/images/issues/kal-1.jpg",
         caption: "Demo warga (Sumber: radartasik.id.com)"
       },
       {
-        url: "/images/issues/kal-2.png",
+        url: "/images/issues/kal-2.jpg",
         caption: "Kondisi wilayah yang dijadikan tempat pertambangan (Sumber: res.cenews.com.cn)"
       }
     ],
@@ -274,11 +274,11 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/damkar-1.png",
+        url: "/images/issues/damkar-1.jpg",
         caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: antara.news.com)"
       },
       {
-        url: "/images/issues/damkar-2.png",
+        url: "/images/issues/damkar-2.jpg",
         caption: "Dokumentasi upaya pemadaman api oleh pemadam kebakaran. (Sumber: detik.com)"
       }
     ],
@@ -319,7 +319,7 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/dprd-1.png",
+        url: "/images/issues/dprd-1.jpg",
         caption: "(Sumber: dprd.sumbarprov.go.id.com)"
       },
     ],
@@ -647,8 +647,8 @@ export const ISSUES: Issue[] = [
     status: "aktif",
     verificationNote: REAL_NOTE,
     images: [
-      { url: "/images/issues/aceh-1.png", source: "bnpb.go.id.com", },
-      { url: "/images/issues/aceh-2.png", source: "oto.okezone.com", }
+      { url: "/images/issues/aceh-1.jpg", source: "bnpb.go.id.com", },
+      { url: "/images/issues/aceh-2.jpg", source: "oto.okezone.com", }
     ],
     article: [
       "Banjir bandang kembali menerjang wilayah Kabupaten Tanah Datar, Sumatra Barat, pada Minggu, 1 November 2026. Peristiwa tersebut terjadi sekitar pukul 13.30 WIB di Jorong Koto Tinggi, Nagari Pandai Sikek, Kecamatan X Koto. Hujan berintensitas tinggi menyebabkan aliran air dari kawasan hulu Gunung Singgalang meningkat dan meluap ke wilayah permukiman warga. Dalam waktu singkat, air membawa material lumpur dan menggenangi jalan, rumah, serta lahan pertanian masyarakat.",
@@ -807,7 +807,7 @@ export const ISSUES: Issue[] = [
     verificationNote: REAL_NOTE,
     images: [
       {
-        url: "/images/issues/bandung.png",
+        url: "/images/issues/bandung.jpg",
         source: "tirto.id",
         caption: "Ilustrasi penanganan dan penyelidikan kasus kekerasan remaja di Kota Bandung (tirto.id)"
       }
