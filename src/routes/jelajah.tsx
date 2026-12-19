@@ -23,13 +23,13 @@ import { playSound } from "@/lib/sound";
 export const Route = createFileRoute("/jelajah")({
   head: () => ({
     meta: [
-      { title: "Jelajah Isu — NUSASCOPE" },
+      { title: "Jelajah Isu" },
       {
         name: "description",
         content:
           "Direktori isu Indonesia yang dijelaskan dengan bahasa sederhana, lengkap dengan status verifikasi dan sumber.",
       },
-      { property: "og:title", content: "Jelajah Isu — NUSASCOPE" },
+      { property: "og:title", content: "Jelajah Isu" },
       { property: "og:description", content: "Cari dan saring isu berdasarkan provinsi, kategori, dan status." },
     ],
   }),

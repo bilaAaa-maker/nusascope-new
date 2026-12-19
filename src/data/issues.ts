@@ -1,10 +1,230 @@
 import type { Issue } from "./types";
 
-const CURRENT_DATE = "2026-12-02";
+const CURRENT_DATE = "2026-12-15";
 const REAL_NOTE =
   "Konten isu dan berita disusun berdasarkan peristiwa nyata dan data resmi dari lembaga terkait.";
 
 export const ISSUES: Issue[] = [
+  {
+    id: "rencana-empat-rumpun-penjurusan-sma-2026",
+    headline: "Rencana Empat Rumpun Penjurusan SMA: Arah Baru Pendidikan dan Pilihan Masa Depan Siswa",
+    summary:
+      "Mendikdasmen mengusulkan model penjurusan baru berupa program studi rumpun terarah (Teknologi dan Rekayasa, Sains dan Kesehatan, Sosial, serta Humaniora) dalam rapat kerja bersama Komisi X DPR RI pada 25 November 2026.",
+    category: "pendidikan",
+    provinces: [],
+    locationLabel: "Indonesia",
+    coords: [106.82, -6.17],
+    eventDate: "2026-11-25",
+    publishedAt: "2026-12-17",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [],
+    article: [
+      "“IPA, IPS, atau Bahasa?” Pertanyaan ini mungkin sudah tidak asing bagi sebagian besar siswa SMA. Selama bertahun-tahun, ketiga kelompok tersebut menjadi pilihan peminatan yang dikenal dalam dunia pendidikan Indonesia. Namun, bagaimana jika pilihan itu berubah menjadi empat rumpun bidang keilmuan dengan cakupan yang berbeda?",
+      "Rencana perubahan tersebut mulai menarik perhatian setelah Menteri Pendidikan Dasar dan Menengah menyampaikan usulan model penjurusan baru dalam rapat kerja bersama Komisi X DPR RI pada 25 November 2026. Pemerintah mengusulkan sistem yang disebut program studi rumpun terarah. Melalui sistem ini, siswa diharapkan dapat mempelajari bidang yang lebih sesuai dengan minat, kemampuan, dan rencana pendidikan mereka setelah lulus SMA.",
+      "Apa saja empat rumpun yang diusulkan?",
+      "Berbeda dengan pembagian IPA, IPS, dan Bahasa, usulan baru ini memiliki empat rumpun bidang keilmuan.",
+      "Teknologi dan Rekayasa berfokus pada matematika tingkat lanjut, fisika, kimia, dan informatika. Rumpun ini berkaitan dengan pengembangan teknologi, komputasi, serta penerapan ilmu teknik dalam kehidupan sehari-hari.",
+      "Sains dan Kesehatan mencakup matematika tingkat lanjut, biologi, kimia, dan fisika. Bidang ini berkaitan dengan ilmu pengetahuan alam, penelitian, serta berbagai bidang kesehatan.",
+      "Sosial mencakup sosiologi, geografi, ekonomi, sejarah tingkat lanjut, dan antropologi. Pembelajarannya berhubungan dengan kehidupan masyarakat, aktivitas ekonomi, kebudayaan, serta berbagai fenomena sosial.",
+      "Humaniora mencakup Bahasa Indonesia tingkat lanjut, Bahasa Inggris tingkat lanjut, bahasa asing, dan antropologi. Rumpun ini memberikan perhatian pada bahasa, budaya, komunikasi, dan pemahaman manusia.",
+      "Dalam rancangan tersebut, siswa akan memilih satu rumpun dengan tiga mata pelajaran wajib rumpun serta satu sampai dua mata pelajaran pilihan bebas. Pilihan mata pelajaran ini dapat berasal dari rumpun yang sama maupun rumpun lain. Dengan demikian, siswa tetap memiliki ruang untuk mempelajari bidang di luar peminatan utamanya.",
+      "Mengapa sistem penjurusan ingin diubah kembali?",
+      "Menurut penjelasan Mendikdasmen, terdapat beberapa pertimbangan di balik usulan tersebut. Salah satunya adalah kesiapan siswa dalam menentukan pilihan pendidikan. Selama ini, keputusan memilih mata pelajaran terkadang dipengaruhi oleh teman sebaya, tren, atau harapan orang tua, bukan sepenuhnya berdasarkan minat dan kemampuan pribadi.",
+      "Selain itu, pemerintah menyoroti adanya kesenjangan kompetensi dasar antara bekal pembelajaran di sekolah dan kebutuhan beberapa program studi di perguruan tinggi. Ketersediaan guru, laboratorium, ruang belajar, serta layanan bimbingan konseling juga menjadi pertimbangan dalam merancang sistem baru ini.",
+      "Meskipun begitu, rencana ini juga memunculkan perhatian dari sejumlah pengamat pendidikan. Salah satu hal yang perlu diperhatikan adalah kemungkinan terbatasnya pilihan siswa apabila pembagian rumpun diterapkan terlalu kaku. Karena itu, fleksibilitas memilih mata pelajaran dan pendampingan dalam menentukan minat menjadi hal penting agar siswa tidak merasa terkunci dalam satu bidang sejak awal SMA.",
+      "Apakah perubahan ini langsung diterapkan di seluruh SMA?",
+      "Belum tentu. Informasi yang diberitakan hingga 17 Desember 2026 masih membahas usulan model penjurusan dari Kemendikdasmen. Artinya, masyarakat perlu membedakan antara rencana kebijakan dan aturan yang sudah resmi diberlakukan.",
+      "Sebelum diterapkan, kesiapan sekolah perlu diperhatikan. Tidak semua sekolah memiliki jumlah guru, fasilitas laboratorium, dan sumber daya pembelajaran yang sama. Sekolah juga perlu memberikan informasi yang cukup agar siswa dapat menentukan rumpun berdasarkan minat dan rencana masa depan, bukan sekadar mengikuti pilihan teman.",
+      "Dengan demikian, keberhasilan sistem baru ini tidak hanya bergantung pada pembagian rumpun, tetapi juga pada bagaimana sekolah mempersiapkan pembelajaran dan mendampingi siswanya."
+    ],
+    emas2045:
+      "Apa hubungannya dengan Indonesia Emas 2045? Indonesia Emas 2045 membutuhkan generasi muda yang memiliki kemampuan sesuai dengan perkembangan zaman. Kemajuan teknologi membutuhkan sumber daya manusia yang memahami sains dan rekayasa, sementara pembangunan masyarakat juga memerlukan kemampuan dalam bidang sosial, bahasa, budaya, dan kemanusiaan. Rencana empat rumpun penjurusan SMA dapat menjadi salah satu upaya untuk mengarahkan pembelajaran sesuai minat dan kebutuhan siswa. Namun, sistem tersebut perlu dirancang secara fleksibel dan didukung fasilitas pendidikan yang memadai agar kesempatan belajar tidak hanya dinikmati oleh siswa di sekolah tertentu. Bagi pelajar, perubahan ini juga menjadi pengingat bahwa memilih bidang pendidikan bukan sekadar mengikuti tren atau keinginan orang lain. Memahami minat, mengenali kemampuan, dan mencari informasi tentang pilihan pendidikan merupakan langkah penting untuk mempersiapkan masa depan.",
+    sources: [
+      { name: "detikEdu – Rencana 4 Penjurusan di SMA Bukan IPA, IPS, Bahasa", url: "https://www.detik.com/edu/sekolah/d-8772190/rencana-4-penjurusan-di-sma-bukan-ipa-ips-bahasa", kind: "media", note: "Pemberitaan usulan empat rumpun penjurusan SMA oleh Kemendikdasmen." },
+      { name: "detikEdu – Rencana 4 Penjurusan di SMA yang Bukan IPA, IPS, Bahasa, Ini Mapel Wajibnya", url: "https://www.detik.com/edu/sekolah/d-8773774/rencana-4-penjurusan-di-sma-yang-bukan-ipa-ips-bahasa-ini-mapel-wajibnya", kind: "media", note: "Rincian empat rumpun dan struktur mata pelajaran yang diusulkan." },
+      { name: "detikEdu – Mendikdasmen Beberkan 4 Alasan Penjurusan SMA Diterapkan Kembali pada 2027", url: "https://www.detik.com/edu/sekolah/d-8772764/mendikdasmen-beberkan-4-alasan-penjurusan-sma-diterapkan-kembali-pada-2027/amp", kind: "media", note: "Pertimbangan di balik usulan perubahan penjurusan SMA." },
+      { name: "detikEdu – Kata Pengamat soal 4 Penjurusan SMA Berisiko Batasi Pilihan Siswa", url: "https://www.detik.com/edu/sekolah/d-8776758/kata-pengamat-soal-4-penjurusan-sma-berisiko-batasi-pilihan-siswa", kind: "media", note: "Catatan pengamat pendidikan terkait fleksibilitas dan kesiapan sekolah." },
+      { name: "RRI – Kemendikdasmen Usulkan Empat Penjurusan Baru di SMA", url: "https://rri.co.id/bengkulu/info-kementerian/2967952/kemendikdasmen-usulkan-empat-penjurusan-baru-di-sma", kind: "media", note: "Informasi usulan model penjurusan baru dalam rapat kerja bersama Komisi X DPR RI." }
+    ],
+    quiz: [
+      {
+        question: "Kapan Menteri Pendidikan Dasar dan Menengah menyampaikan usulan model penjurusan baru dalam rapat kerja bersama Komisi X DPR RI?",
+        options: ["25 November 2026", "17 Desember 2026", "10 Desember 2026", "12 November 2026"],
+        correct: 0,
+        explanation: "Usulan model penjurusan baru disampaikan dalam rapat kerja bersama Komisi X DPR RI pada 25 November 2026."
+      },
+      {
+        question: "Apa saja empat rumpun bidang keilmuan yang diusulkan dalam rancangan tersebut?",
+        options: [
+          "Teknologi dan Rekayasa, Sains dan Kesehatan, Sosial, serta Humaniora",
+          "IPA, IPS, Bahasa, dan Seni Budaya",
+          "Teknik, Kedokteran, Ekonomi, dan Hukum",
+          "Sains Terapan, Sosial Politik, Sastra, dan Vokasi"
+        ],
+        correct: 0,
+        explanation: "Empat rumpun yang diusulkan adalah Teknologi dan Rekayasa, Sains dan Kesehatan, Sosial, serta Humaniora."
+      },
+      {
+        question: "Apa catatan penting terkait penerapan rencana empat rumpun penjurusan SMA berdasarkan informasi hingga 17 Desember 2026?",
+        options: [
+          "Masih berupa usulan kebijakan dan perlu memperhatikan kesiapan sekolah serta fleksibilitas pilihan siswa",
+          "Sudah resmi berlaku wajib di seluruh SMA di Indonesia mulai 17 Desember 2026",
+          "Siswa dilarang memilih mata pelajaran di luar rumpun utamanya",
+          "Tidak memerlukan bimbingan konseling maupun kesiapan laboratorium sekolah"
+        ],
+        correct: 0,
+        explanation: "Hingga 17 Desember 2026 rencana tersebut masih berupa usulan dari Kemendikdasmen sehingga kesiapan sekolah dan fleksibilitas pilihan siswa perlu diperhatikan."
+      }
+    ]
+  },
+  {
+    id: "andi-amran-sulaiman-wakil-presiden-ri-2026",
+    headline: "Andi Amran Sulaiman Resmi Menjadi Wakil Presiden RI: Babak Baru Kepemimpinan Indonesia",
+    summary:
+      "Andi Amran Sulaiman resmi dilantik menjadi Wakil Presiden ke-15 Republik Indonesia pada 11 Desember 2026 melalui Sidang Paripurna MPR berdasarkan Ketetapan MPR Nomor 5/MPR/2026 untuk sisa masa jabatan 2024–2029.",
+    category: "kebijakan",
+    provinces: ["DKI Jakarta"],
+    locationLabel: "Jakarta, DKI Jakarta, Indonesia",
+    coords: [106.82, -6.17],
+    eventDate: "2026-12-11",
+    publishedAt: "2026-12-17",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [
+      { url: "/images/issues/bowo.png", source: "wapresi.go.id", caption: "Dokumentasi terkait prosesi kenegaraan (wapresi.go.id)" },
+      { url: "/images/issues/amran.jpg", source: "presidenri.go.id", caption: "Dokumentasi terkait pelantikan Wakil Presiden RI (presidenri.go.id)" }
+    ],
+    article: [
+      "Pergantian seorang wakil presiden bukan sekadar perubahan nama dalam susunan pemerintahan. Di baliknya, terdapat proses konstitusional yang melibatkan Presiden, MPR, dan berbagai tahapan pengambilan keputusan. Hal tersebut terjadi pada Desember 2026, ketika Andi Amran Sulaiman resmi dilantik sebagai Wakil Presiden Republik Indonesia untuk menggantikan Gibran Rakabuming Raka.",
+      "Peristiwa ini bermula setelah Gibran menyampaikan pengunduran dirinya pada 12 November 2026. Untuk mengisi kekosongan jabatan tersebut, Presiden Prabowo Subianto kemudian mengajukan dua calon kepada MPR, yaitu Andi Amran Sulaiman dan Sugiono. Keduanya diajukan untuk mengemban jabatan Wakil Presiden hingga berakhirnya masa pemerintahan periode 2024–2029.",
+      "Bagaimana Andi Amran Sulaiman terpilih?",
+      "Pada 11 Desember 2026, MPR menggelar sidang paripurna untuk menentukan Wakil Presiden pengganti Gibran. Sebelum sidang tersebut, pimpinan MPR, perwakilan fraksi, kelompok DPD, serta kedua calon mengikuti rapat gabungan untuk membahas mekanisme pengisian jabatan.",
+      "Dalam proses musyawarah mufakat, Sugiono menyampaikan bahwa dirinya dan Amran merupakan bagian dari pemerintahan Presiden Prabowo. Ia kemudian mempersilakan Amran untuk mengisi posisi Wakil Presiden. Kesepakatan tersebut disetujui oleh anggota MPR yang hadir, sehingga Andi Amran Sulaiman ditetapkan sebagai Wakil Presiden terpilih.",
+      "Penetapan tersebut dituangkan dalam Ketetapan MPR Nomor 5/MPR/2026. Ketetapan ini menjadi dasar pelantikan Andi Amran sebagai Wakil Presiden untuk sisa masa jabatan 2024–2029.",
+      "Pelantikan Wakil Presiden pada 11 Desember 2026",
+      "Setelah ditetapkan sebagai Wakil Presiden terpilih, Andi Amran Sulaiman menjalani prosesi pelantikan dalam Sidang Paripurna MPR di Gedung Nusantara, Kompleks Parlemen, Jakarta, pada Jumat, 11 Desember 2026.",
+      "Prosesi diawali dengan lagu kebangsaan Indonesia Raya dan mengheningkan cipta. Selanjutnya, Ketua MPR Ahmad Muzani memandu pengucapan sumpah jabatan Amran di hadapan anggota MPR dan Presiden Prabowo Subianto yang turut menyaksikan pelantikan tersebut.",
+      "Setelah mengucapkan sumpah, Amran menandatangani berita acara pelantikan bersama pimpinan MPR. Dengan demikian, ia resmi menjadi Wakil Presiden ke-15 Republik Indonesia dan mulai menjalankan tugas untuk sisa masa jabatan hingga 20 Oktober 2029.",
+      "Siapa Andi Amran Sulaiman?",
+      "Sebelum menjabat sebagai Wakil Presiden, Andi Amran Sulaiman dikenal sebagai Menteri Pertanian dalam Kabinet Merah Putih. Latar belakangnya berkaitan erat dengan bidang pertanian dan pengembangan sektor pangan Indonesia.",
+      "Pengangkatannya sebagai Wakil Presiden membuat tanggung jawabnya semakin luas. Jika sebelumnya ia berfokus pada urusan pertanian, kini ia harus menjalankan tugas kenegaraan sebagai pendamping Presiden serta membantu penyelenggaraan pemerintahan secara lebih luas.",
+      "Dalam sidang penetapan Wakil Presiden, persoalan pembangunan dan kondisi masyarakat Papua juga disampaikan sebagai salah satu perhatian yang perlu mendapat perhatian pemerintah. Hal ini menunjukkan bahwa tanggung jawab pemerintahan tidak hanya berkaitan dengan satu sektor, tetapi juga mencakup berbagai persoalan pembangunan nasional.",
+      "Apa yang perlu diperhatikan setelah pergantian Wakil Presiden?",
+      "Pergantian Wakil Presiden membawa tanggung jawab untuk menjaga kesinambungan penyelenggaraan pemerintahan. Masyarakat perlu memperhatikan bagaimana pembagian tugas antara Presiden dan Wakil Presiden dijalankan, bagaimana kebijakan pemerintah diteruskan, serta bagaimana berbagai persoalan nasional ditangani.",
+      "Selain itu, proses pengangkatan Amran juga memperlihatkan bagaimana konstitusi mengatur pengisian kekosongan jabatan Wakil Presiden. Mekanisme tersebut penting agar pergantian pejabat negara tetap berlangsung melalui prosedur yang memiliki dasar hukum."
+    ],
+    emas2045:
+      "Apa hubungannya dengan Indonesia Emas 2045? Indonesia Emas 2045 bukan hanya tentang pertumbuhan ekonomi dan kemajuan teknologi, tetapi juga tentang kemampuan Indonesia memenuhi kebutuhan dasar masyarakatnya secara mandiri. Salah satu tantangan penting dalam mewujudkan hal tersebut adalah ketahanan pangan. Latar belakang Andi Amran Sulaiman di bidang pertanian membuat perhatian terhadap sektor pangan menjadi salah satu hal yang relevan untuk dicermati dari kepemimpinannya. Indonesia masih perlu menghadapi berbagai tantangan, mulai dari menjaga produktivitas pertanian, meningkatkan kesejahteraan petani, hingga memastikan ketersediaan pangan di tengah perubahan iklim dan pertumbuhan jumlah penduduk. Karena itu, pergantian wakil presiden bukan sekadar perubahan susunan pejabat negara. Masyarakat juga perlu memperhatikan bagaimana kepemimpinan baru berkontribusi terhadap persoalan-persoalan nyata yang menentukan masa depan bangsa. Pada akhirnya, keberhasilan menuju Indonesia Emas 2045 tidak cukup diukur dari siapa yang menduduki jabatan pemerintahan, tetapi juga dari dampak kebijakan yang benar-benar dirasakan masyarakat.",
+    sources: [
+      { name: "MPR RI – MPR Tetapkan Andi Amran Sulaiman Wakil Presiden", url: "https://www.mpr.go.id/berita/mpr-tetapkan-andi-amran-sulaiman-wakil-presiden", kind: "lembaga resmi", note: "Penetapan Wakil Presiden oleh MPR." },
+      { name: "Presiden RI – Presiden Prabowo Hadiri Pelantikan Andi Amran Sulaiman", url: "https://presidenri.go.id/siaran-pers/presiden-prabowo-hadiri-pelantikan-andi-amran-sulaiman-sebagai-wakil-presiden-ri-untuk-sisa-masa-jabatan-2024-2029/", kind: "lembaga resmi", note: "Siaran pers pelantikan Wakil Presiden RI untuk sisa masa jabatan 2024–2029." },
+      { name: "ANTARA News – Andi Amran Sulaiman Resmi Jadi Wakil Presiden RI", url: "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri", kind: "media", note: "Laporan pelantikan Andi Amran Sulaiman sebagai Wakil Presiden RI." },
+      { name: "ANTARA News – MPR Tetapkan Pelantikan Amran sebagai Wapres hingga 2029", url: "https://www.antaranews.com/berita/5915195/mpr-tetapkan-pelantikan-amran-sebagai-wapres-hingga-2029", kind: "media", note: "Informasi penetapan masa jabatan Wakil Presiden hingga 2029." },
+      { name: "Wapres RI – Andi Amran Sulaiman Dilantik sebagai Wakil Presiden ke-15 RI", url: "https://wapresri.go.id/andi-amran-sulaiman-dilantik-sebagai-wakil-presiden-ke-15-ri/", kind: "lembaga resmi", note: "Informasi resmi pelantikan Wakil Presiden ke-15 RI pada 11 Desember 2026." }
+    ],
+    quiz: [
+      {
+        question: "Apa dasar ketetapan MPR atas penetapan Andi Amran Sulaiman sebagai Wakil Presiden untuk sisa masa jabatan 2024–2029?",
+        options: ["Ketetapan MPR Nomor 5/MPR/2026", "Ketetapan MPR Nomor 1/MPR/2024", "Keppres Nomor 13 Tahun 1957", "Ketetapan MPR Nomor 3/MPR/2026"],
+        correct: 0,
+        explanation: "Penetapan Andi Amran Sulaiman dituangkan dalam Ketetapan MPR Nomor 5/MPR/2026."
+      },
+      {
+        question: "Kapan prosesi pelantikan Andi Amran Sulaiman sebagai Wakil Presiden ke-15 RI berlangsung di Gedung Nusantara, Jakarta?",
+        options: ["Jumat, 11 Desember 2026", "12 November 2026", "10 November 2026", "17 Desember 2026"],
+        correct: 0,
+        explanation: "Prosesi pelantikan berlangsung dalam Sidang Paripurna MPR di Gedung Nusantara pada Jumat, 11 Desember 2026."
+      },
+      {
+        question: "Apa latar belakang jabatan Andi Amran Sulaiman sebelum diangkat menjadi Wakil Presiden?",
+        options: [
+          "Menteri Pertanian dalam Kabinet Merah Putih",
+          "Ketua DPD RI",
+          "Gubernur DKI Jakarta",
+          "Menteri Luar Negeri"
+        ],
+        correct: 0,
+        explanation: "Sebelum menjadi Wakil Presiden, Andi Amran Sulaiman menjabat sebagai Menteri Pertanian dalam Kabinet Merah Putih."
+      }
+    ]
+  },
+  {
+    id: "papua-dalam-ketegangan-hoaks-konflik-2026",
+    headline: "Papua dalam Ketegangan: Saat Hoaks Memperkeruh Konflik dan Mengancam Kehidupan Masyarakat",
+    summary:
+      "Penyebaran kabar hoaks mengenai meninggalnya 18 mahasiswa Papua di Kendari memicu ketegangan dan kerusuhan di sejumlah wilayah Papua pada awal Desember 2026, memperburuk kondisi keamanan dan berdampak pada warga sipil.",
+    category: "sosial",
+    provinces: ["Papua", "Sulawesi Tenggara"],
+    locationLabel: "Sejumlah wilayah di Tanah Papua dan Kendari, Sulawesi Tenggara",
+    coords: [140.71, -2.53],
+    eventDate: "2026-12-01",
+    publishedAt: "2026-12-17",
+    lastChecked: CURRENT_DATE,
+    status: "aktif",
+    verificationNote: REAL_NOTE,
+    images: [
+      { url: "/images/issues/papua-1.png", source: "gettyimages.com", caption: "Dokumentasi situasi terkait peristiwa di Papua (gettyimages.com)" },
+      { url: "/images/issues/papua-2.png", source: "sumbar.antaranews.com", caption: "Dokumentasi pemberitaan terkait peristiwa di Papua (sumbar.antaranews.com)" }
+    ],
+    article: [
+      "Ada kalanya sebuah informasi yang belum terbukti kebenarannya dapat menimbulkan dampak jauh lebih besar daripada yang dibayangkan. Hal tersebut terlihat dalam rangkaian kerusuhan yang terjadi di sejumlah wilayah Papua pada awal Desember 2026. Informasi yang menyebutkan bahwa belasan mahasiswa Papua meninggal dunia di Kendari menyebar luas melalui media sosial dan aplikasi pesan. Kabar tersebut kemudian memperkeruh situasi yang sejak awal sudah dipenuhi ketegangan.",
+      "Berawal dari sebuah informasi yang keliru",
+      "Peristiwa ini bermula dari insiden yang melibatkan asrama mahasiswa Papua di Kendari, Sulawesi Tenggara, pada 1 Desember 2026. Setelah kejadian tersebut, beredar kabar melalui WhatsApp dan berbagai media sosial yang menyebutkan bahwa 18 mahasiswa Papua meninggal dunia. Namun, informasi tersebut tidak benar. Kepolisian menyatakan bahwa jumlah korban meninggal dalam insiden di Kendari adalah dua orang, bukan 18 seperti yang ramai diberitakan di media sosial.",
+      "Masalahnya, informasi yang belum terverifikasi itu telanjur menyebar dan memicu kemarahan serta ketegangan di sejumlah wilayah Papua. Kerusuhan kemudian terjadi di beberapa daerah dan berdampak pada masyarakat yang tidak terlibat langsung dalam persoalan tersebut.",
+      "Berdasarkan keterangan Polri yang disampaikan pada 7 Desember 2026, rangkaian kerusuhan mengakibatkan 62 orang meninggal dunia dan 69 orang mengalami luka-luka. Selain itu, 1.111 warga dilaporkan mengungsi dan ratusan bangunan mengalami kerusakan. Angka tersebut merupakan data yang disampaikan dalam konferensi pers kepolisian pada tanggal tersebut.",
+      "Konflik yang tidak sesederhana kerusuhan",
+      "Namun, persoalan di Papua sebenarnya tidak dimulai dari penyebaran informasi palsu pada Desember ini. Wilayah tersebut telah menghadapi persoalan yang kompleks selama bertahun-tahun, termasuk konflik bersenjata, ketegangan politik, ketimpangan pembangunan, serta persoalan kepercayaan antara masyarakat dan pemerintah.",
+      "Karena itu, penting untuk tidak menyederhanakan situasi ini sebagai pertikaian antara seluruh masyarakat Papua dengan kelompok pendatang. Ada berbagai pihak dengan pengalaman dan kepentingan yang berbeda, sementara warga sipil dari berbagai latar belakang justru ikut menanggung dampaknya.",
+      "Kerusuhan yang terjadi juga memperlihatkan betapa rentannya masyarakat ketika informasi yang belum terverifikasi bercampur dengan ketegangan sosial yang telah lama berlangsung.",
+      "Mengapa masyarakat sipil menjadi pihak yang paling terdampak?",
+      "Dampak konflik tidak berhenti pada persoalan keamanan. Warga yang harus meninggalkan tempat tinggalnya menghadapi ketidakpastian mengenai tempat berlindung, kebutuhan sehari-hari, pendidikan, dan pekerjaan. Anak-anak juga berisiko mengalami gangguan dalam kegiatan belajar ketika lingkungan tempat tinggal mereka tidak lagi aman.",
+      "Bagi masyarakat yang menggantungkan penghasilan dari aktivitas perdagangan dan pekerjaan harian, situasi seperti ini dapat menghambat kegiatan ekonomi. Bahkan setelah kondisi mulai membaik, pemulihan rasa aman dan kepercayaan antarmasyarakat tidak selalu berlangsung dengan cepat.",
+      "Dengan demikian, penanganan konflik tidak cukup hanya berfokus pada pemulihan keamanan. Perlindungan warga sipil, pemulihan fasilitas umum, pendampingan bagi masyarakat terdampak, serta penyelesaian persoalan secara adil juga perlu menjadi perhatian."
+    ],
+    emas2045:
+      "Apa hubungannya dengan Indonesia Emas 2045? Indonesia Emas 2045 bukan hanya tentang menjadi negara dengan ekonomi besar atau teknologi yang semakin maju. Cita-cita tersebut juga berarti memastikan bahwa seluruh masyarakat Indonesia memiliki kesempatan untuk hidup aman, memperoleh pendidikan yang layak, dan menikmati hasil pembangunan tanpa terkecuali. Peristiwa di Papua menjadi pengingat bahwa pembangunan nasional masih menghadapi tantangan besar apabila konflik dan ketimpangan sosial belum terselesaikan. Kemajuan Indonesia tidak seharusnya hanya dirasakan oleh masyarakat di wilayah tertentu, tetapi juga harus menjangkau masyarakat di daerah yang selama ini menghadapi persoalan keamanan dan pembangunan. Di sisi lain, kejadian ini menunjukkan bahwa literasi digital memiliki peran penting dalam menjaga kehidupan sosial. Masyarakat perlu membiasakan diri memeriksa sumber informasi, membandingkan pemberitaan, dan tidak langsung menyebarkan kabar yang belum terbukti. Sebab, informasi yang keliru bukan hanya dapat menyesatkan, tetapi juga memperburuk hubungan antarkelompok masyarakat. Indonesia tidak akan benar-benar menjadi negara maju pada 2045 jika sebagian masyarakatnya masih harus hidup dalam ketakutan dan merasa tertinggal dari pembangunan. Perdamaian, keadilan, dan pemerataan bukan sekadar pelengkap kemajuan, melainkan bagian penting dari fondasi Indonesia Emas.",
+    sources: [
+      { name: "Komdigi – Polri Tetapkan Delapan Tersangka Hoaks Pemicu Kerusuhan Papua", url: "https://djkpm.komdigi.go.id/berita/siaran-pers/240/polri-tetapkan-delapan-tersangka-hoaks-pemicu-kerusuhan-papua", kind: "lembaga resmi", note: "Siaran pers terkait penanganan hoaks pemicu kerusuhan di Papua." },
+      { name: "AP News – Indonesia Papua Independence Anniversary Deadly Unrest Evacuation", url: "https://apnews.com/article/indonesia-papua-independence-anniversary-deadly-unrest-evacuation-adc2ccbd8a9d48069afa2f2c886baae3", kind: "media", note: "Laporan perkembangan peristiwa di Papua." },
+      { name: "BBC Latest News Indonesia", url: "https://bbclatestnews.pages.dev/indonesia/articles/cre3d0e783e9o", kind: "media", note: "Pemberitaan terkait peristiwa di Papua." },
+      { name: "Kompas – Hoaxes and Incidents in Papua", url: "https://go.kompas.com/read/2026/12/07/102640974/hoaxes-and-incidents-in-papua-when-false-information-sparks-real-conflict?page=1&", kind: "media", note: "Liputan mengenai hoaks dan insiden di Papua pada Desember 2026." },
+      { name: "The Jakarta Post – How an Online Falsehood Fueled Papua's Deadliest Riots in Years", url: "https://www.thejakartapost.com/indonesia/2026/12/16/how-an-online-falsehood-fueled-papuas-deadliest-riots-in-years", kind: "media", note: "Laporan mengenai penyebaran informasi keliru dan dampaknya di Papua." },
+      { name: "ANTARA News Aceh – Cek Fakta 18 Mahasiswa Papua Tewas Akibat Kerusuhan di Kendari", url: "https://aceh.antaranews.com/berita/415551/cek-fakta-benarkah-18-mahasiswa-papua-tewas-akibat-kerusuhan-di-kendari", kind: "media", note: "Cek fakta terkait kabar jumlah korban di Kendari." }
+    ],
+    quiz: [
+      {
+        question: "Berapa jumlah korban meninggal dalam insiden di Kendari yang dinyatakan kepolisian dibandingkan kabar hoaks yang beredar di media sosial?",
+        options: [
+          "Dua orang meninggal dunia, bukan 18 orang seperti kabar yang menyebar",
+          "18 orang meninggal dunia sesuai kabar di media sosial",
+          "62 orang meninggal dunia dalam insiden di Kendari",
+          "Tidak ada korban jiwa dalam insiden tersebut"
+        ],
+        correct: 0,
+        explanation: "Kepolisian menyatakan jumlah korban meninggal dalam insiden di Kendari adalah dua orang, bukan 18 seperti yang ramai diberitakan."
+      },
+      {
+        question: "Berdasarkan keterangan Polri pada 7 Desember 2026, berapa jumlah warga yang dilaporkan mengungsi akibat rangkaian kerusuhan?",
+        options: ["1.111 warga", "69 warga", "62 warga", "18 warga"],
+        correct: 0,
+        explanation: "Menurut keterangan Polri pada 7 Desember 2026, 1.111 warga dilaporkan mengungsi (dengan 62 meninggal dunia dan 69 luka-luka)."
+      },
+      {
+        question: "Mengapa literasi digital penting dalam situasi ketegangan sosial seperti peristiwa ini?",
+        options: [
+          "Membantu memeriksa sumber informasi dan membandingkan pemberitaan agar kabar yang belum terbukti tidak memperburuk ketegangan",
+          "Membuat kabar hoaks tidak perlu diverifikasi sebelum dibagikan",
+          "Menggantikan peran perlindungan warga sipil dan pemulihan fasilitas umum",
+          "Menghapus kebutuhan akan keadilan dan pemerataan pembangunan"
+        ],
+        correct: 0,
+        explanation: "Memeriksa sumber informasi, membandingkan pemberitaan, dan tidak langsung menyebarkan kabar yang belum terbukti membantu mencegah informasi keliru memperburuk hubungan antarkelompok."
+      }
+    ]
+  },
   {
     id: "nikel-morowali-2025",
     headline: "Kemajuan Industri Nikel di Morowali: Antara Pertumbuhan Ekonomi dan Ancaman Lingkungan",
@@ -187,7 +407,7 @@ export const ISSUES: Issue[] = [
       { question: "Bagaimana respons awal Pemerintah Kabupaten Banjar terhadap aksi damai warga pada 16 September 2026?", options: ["Menolak menemui warga secara mutlak", "Menerima aspirasi tersebut dan merencanakan penindakan serta tim terpadu", "Menutup seluruh kegiatan warga desa", "Memindahkan seluruh warga ke provinsi lain"], correct: 1, explanation: "Pemerintah Kabupaten Banjar menerima aspirasi warga dan menyatakan akan menindaklanjutinya melalui koordinasi serta pembentukan tim terpadu." }
     ]
   },
- {
+  {
     id: "karhutla-kalimantan-2026",
     headline: "Ketika Kalimantan Diselimuti Asap: Karhutla yang Mengancam Hutan dan Kehidupan dari Barat hingga Utara",
     summary:
@@ -257,8 +477,8 @@ export const ISSUES: Issue[] = [
       { question: "Mengapa lahan gambut yang kering sangat berbahaya ketika terjadi kebakaran?", options: ["Karena apinya mudah padam sendiri", "Karena api dapat menjalar di bawah permukaan tanah dan sulit dipadamkan", "Karena gambut tidak bisa terbakar sama sekali", "Karena hanya menghasilkan air bersih"], correct: 1, explanation: "Gambut kering dapat membuat api menjalar di bawah permukaan tanah sehingga sulit dideteksi dan dipadamkan." },
       { question: "Apa bentuk tindakan tegas yang diambil pemerintah terhadap perusahaan yang arealnya terbukti mengalami kebakaran hutan?", options: ["Memberikan bonus tambahan", "Mengenakan sanksi administratif (seperti pembekuan/pencabutan izin) serta memproses hukum", "Menjadikan perusahaan sebagai cagar alam", "Meniadakan seluruh pengawasan lingkungan"], correct: 1, explanation: "Pemerintah mengenakan sanksi administratif serta menjalankan proses hukum terhadap subjek hukum terkait." }
     ]
- },
- {
+  },
+  {
     id: "karhutla-sumsel-2026",
     headline: "Kebakaran Hutan dan Lahan Sumatra Selatan: Api yang Tak Kunjung Padam, Asap yang Mengancam Kehidupan",
     summary:
@@ -342,7 +562,7 @@ export const ISSUES: Issue[] = [
       { question: "Apa rekomendasi utama DPRD Sumbar kepada pemerintah provinsi untuk menyelesaikan masalah ini?", options: ["Menjual seluruh aset ke pihak swasta asing", "Mem bentuk tim terpadu di bawah koordinasi Sekda dan unit khusus pengelolaan aset", "Membiarkan aset terbengkalai selamanya", "Membubarkan instansi pemerintahan daerah"], correct: 1, explanation: "DPRD merekomendasikan pembentukan tim terpadu di bawah koordinasi Sekda serta unit khusus pengelolaan aset." }
     ]
   },
- {
+  {
     id: "karhutla-papua-selatan-2026",
     headline: "Ketika Api Meluas di Papua Selatan: Ratusan Ribu Hektare Lahan Terdampak Kebakaran",
     summary:
@@ -429,7 +649,7 @@ export const ISSUES: Issue[] = [
       { question: "Berapa volume air bersih yang disalurkan Kementerian PU melalui Balai Wilayah Sungai Papua pada 28 Agustus 2026?", options: ["9.200 liter untuk sekitar 185 kepala keluarga", "1.800 liter untuk satu keluarga", "50.000 liter untuk satu distrik", "500 liter untuk sekolah saja"], correct: 0, explanation: "Kementerian PU menyalurkan 9.200 liter air bersih bagi sekitar 185 kepala keluarga di tiga titik permukiman." }
     ]
   },
- {
+  {
     id: "perlindungan-perempuan-tanah-papua-2026",
     headline: "Suara yang Belum Banyak Terdengar: Tantangan Perlindungan Perempuan di Tanah Papua",
     summary:
@@ -464,8 +684,8 @@ export const ISSUES: Issue[] = [
       { question: "Apa saja kendala yang dihadapi korban saat berusaha mencari pertolongan menurut catatan Komnas Perempuan?", options: ["Laporan ditangani secara bermasalah, keterbatasan pendampingan, dan hambatan biaya pemeriksaan", "Terlalu banyaknya pusat layanan di setiap distrik", "Korban tidak diperbolehkan datang ke kantor polisi", "Semua kasus langsung selesai tanpa proses hukum"], correct: 0, explanation: "Komnas Perempuan mencatat kendala berupa penanganan laporan bermasalah, minim pendampingan, dan hambatan biaya pemeriksaan." }
     ]
   },
- {
-  id: "demo-kebebasan-berpendapat-yogyakarta-2026",
+  {
+    id: "demo-kebebasan-berpendapat-yogyakarta-2026",
     headline: "Demonstrasi Yogyakarta 10 November 2026: Menguji Kebebasan Berpendapat dan Tanggung Jawab Aparat",
     summary:
       "Demonstrasi peringatan Hari Pahlawan pada 10 November 2026 di Yogyakarta berujung kericuhan dan penangkapan ratusan peserta aksi, memicu sorotan terhadap prosedur pengamanan aparat dan perlindungan hak demokrasi.",

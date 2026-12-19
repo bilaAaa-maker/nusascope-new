@@ -315,3 +315,30 @@ button:hover, a.btn:hover, .btn-glow:hover {
 .header-link:hover::after {
   width: 100%;
 }
+@keyframes storyFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.story-stagger {
+  opacity: 0;
+  animation: storyFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.story-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.story-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.story-delay-3 {
+  animation-delay: 0.24s;
+}

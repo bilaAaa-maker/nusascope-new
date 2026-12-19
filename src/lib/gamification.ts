@@ -250,7 +250,7 @@ export function claimDailyMission(missionId: string): UserProfile | null {
 export const COSTUMES = [
   { 
     id: "c1", 
-    name: "Pakaian Adat Sunda Opi", 
+    name: "Pakaian Adat Opi", 
     mascotId: "opi", 
     price: 150, 
     image: "/mascots/opi-idle-adat.png", 
