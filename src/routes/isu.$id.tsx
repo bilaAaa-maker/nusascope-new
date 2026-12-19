@@ -18,7 +18,6 @@ export const Route = createFileRoute("/isu/$id")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `${loaderData.issue.headline} — NUSASCOPE` },
           { name: "description", content: loaderData.issue.summary },
           { property: "og:title", content: loaderData.issue.headline },
           { property: "og:description", content: loaderData.issue.summary },

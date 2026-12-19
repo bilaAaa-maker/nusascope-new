@@ -5,7 +5,7 @@ export const Route = createFileRoute("/metodologi")({
     meta: [
       { title: "Metodologi" },
       { name: "description", content: "Cara NUSASCOPE memilih isu, menilai sumber, menyusun artikel, dan membuat kuis, beserta keterbatasan prototipe." },
-      { property: "og:title", content: "Metodologi — NUSASCOPE" },
+      { property: "og:title", content: "Metodologi" },
       { property: "og:description", content: "Bagaimana NUSASCOPE memilih dan menyajikan informasi." },
     ],
   }),
